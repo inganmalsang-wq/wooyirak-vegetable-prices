@@ -3,7 +3,7 @@
   "source": "농림축산식품 공공데이터포털 / 전국 공영도매시장 실시간 경락정보",
   "source_url": "https://data.mafra.go.kr/opendata/data/indexOpenDataDetail.do?data_id=20240625000000002460",
   "method": "시장·품목·세부품종·동일 포장규격별 실거래 경락가격(원/kg)의 중앙값과 수량(QTY×규격중량) 합계; 단위 식별 불가능한 거래 제외",
-  "updated_at": "2026-12-05T01:59:09+09:00",
+  "updated_at": "2026-12-05T19:42:49+09:00",
   "markets": {
     "110001": "서울가락",
     "210001": "부산엄궁",
@@ -115734,8 +115734,8 @@
       "standard": "3.000kg상자",
       "kg_per_package": 3.0,
       "price_kg": 4500,
-      "trade_count": 67,
-      "quantity_kg": 2937.0
+      "trade_count": 670,
+      "quantity_kg": 29370.0
     },
     {
       "date": "2026-12-04",
@@ -115746,8 +115746,8 @@
       "standard": "1.000kg상자",
       "kg_per_package": 1.0,
       "price_kg": 8000,
-      "trade_count": 23,
-      "quantity_kg": 23.0
+      "trade_count": 230,
+      "quantity_kg": 230.0
     },
     {
       "date": "2026-12-04",
@@ -115758,8 +115758,8 @@
       "standard": "2.000kg상자",
       "kg_per_package": 2.0,
       "price_kg": 8500,
-      "trade_count": 332,
-      "quantity_kg": 13254.0
+      "trade_count": 3338,
+      "quantity_kg": 133026.0
     },
     {
       "date": "2026-12-04",
@@ -115770,8 +115770,8 @@
       "standard": "2.400kg상자",
       "kg_per_package": 2.4,
       "price_kg": 3750,
-      "trade_count": 1,
-      "quantity_kg": 2.4
+      "trade_count": 10,
+      "quantity_kg": 24.0
     },
     {
       "date": "2026-12-04",
@@ -115782,8 +115782,8 @@
       "standard": "3.000kg상자",
       "kg_per_package": 3.0,
       "price_kg": 5000,
-      "trade_count": 192,
-      "quantity_kg": 9240.0
+      "trade_count": 1920,
+      "quantity_kg": 92400.0
     },
     {
       "date": "2026-12-04",
@@ -115794,8 +115794,8 @@
       "standard": "3.700kg상자",
       "kg_per_package": 3.7,
       "price_kg": 3378,
-      "trade_count": 1,
-      "quantity_kg": 3.7
+      "trade_count": 10,
+      "quantity_kg": 37.0
     },
     {
       "date": "2026-12-04",
@@ -115806,8 +115806,8 @@
       "standard": "4.000kg상자",
       "kg_per_package": 4.0,
       "price_kg": 5375,
-      "trade_count": 242,
-      "quantity_kg": 3980.0
+      "trade_count": 2420,
+      "quantity_kg": 39800.0
     },
     {
       "date": "2026-12-04",
@@ -115818,8 +115818,8 @@
       "standard": "4.260kg상자",
       "kg_per_package": 4.26,
       "price_kg": 5986,
-      "trade_count": 1,
-      "quantity_kg": 4.3
+      "trade_count": 10,
+      "quantity_kg": 42.6
     },
     {
       "date": "2026-12-04",
@@ -115830,8 +115830,8 @@
       "standard": "5.000kg상자",
       "kg_per_package": 5.0,
       "price_kg": 4900,
-      "trade_count": 1,
-      "quantity_kg": 5.0
+      "trade_count": 10,
+      "quantity_kg": 50.0
     },
     {
       "date": "2026-12-04",
@@ -115842,8 +115842,8 @@
       "standard": "8.000kg상자",
       "kg_per_package": 8.0,
       "price_kg": 4312,
-      "trade_count": 3,
-      "quantity_kg": 88.0
+      "trade_count": 30,
+      "quantity_kg": 880.0
     },
     {
       "date": "2026-12-04",
@@ -115854,8 +115854,8 @@
       "standard": "2.000kg상자",
       "kg_per_package": 2.0,
       "price_kg": 2500,
-      "trade_count": 1,
-      "quantity_kg": 2.0
+      "trade_count": 10,
+      "quantity_kg": 20.0
     },
     {
       "date": "2026-12-04",
@@ -115866,8 +115866,8 @@
       "standard": "2.600kg상자",
       "kg_per_package": 2.6,
       "price_kg": 4627,
-      "trade_count": 1,
-      "quantity_kg": 2.6
+      "trade_count": 10,
+      "quantity_kg": 26.0
     },
     {
       "date": "2026-12-04",
@@ -115878,8 +115878,8 @@
       "standard": "2.700kg상자",
       "kg_per_package": 2.7,
       "price_kg": 3626,
-      "trade_count": 1,
-      "quantity_kg": 2.7
+      "trade_count": 10,
+      "quantity_kg": 27.0
     },
     {
       "date": "2026-12-04",
@@ -115890,8 +115890,8 @@
       "standard": "2.800kg상자",
       "kg_per_package": 2.8,
       "price_kg": 3000,
-      "trade_count": 1,
-      "quantity_kg": 2.8
+      "trade_count": 10,
+      "quantity_kg": 28.0
     },
     {
       "date": "2026-12-04",
@@ -115901,9 +115901,9 @@
       "variety": "깻잎순",
       "standard": "3.000kg상자",
       "kg_per_package": 3.0,
-      "price_kg": 3272,
-      "trade_count": 2,
-      "quantity_kg": 9.0
+      "price_kg": 4377,
+      "trade_count": 29,
+      "quantity_kg": 387.0
     },
     {
       "date": "2026-12-04",
@@ -115914,8 +115914,8 @@
       "standard": "3.100kg상자",
       "kg_per_package": 3.1,
       "price_kg": 3000,
-      "trade_count": 1,
-      "quantity_kg": 3.1
+      "trade_count": 10,
+      "quantity_kg": 31.0
     },
     {
       "date": "2026-12-04",
@@ -115926,8 +115926,8 @@
       "standard": "3.200kg상자",
       "kg_per_package": 3.2,
       "price_kg": 3125,
-      "trade_count": 3,
-      "quantity_kg": 9.6
+      "trade_count": 30,
+      "quantity_kg": 96.0
     },
     {
       "date": "2026-12-04",
@@ -115937,9 +115937,9 @@
       "variety": "깻잎순",
       "standard": "4.000kg상자",
       "kg_per_package": 4.0,
-      "price_kg": 3875,
-      "trade_count": 216,
-      "quantity_kg": 3904.0
+      "price_kg": 4000,
+      "trade_count": 2187,
+      "quantity_kg": 39472.0
     },
     {
       "date": "2026-12-04",
@@ -115950,8 +115950,20 @@
       "standard": "4.400kg상자",
       "kg_per_package": 4.4,
       "price_kg": 6250,
-      "trade_count": 1,
-      "quantity_kg": 4.4
+      "trade_count": 10,
+      "quantity_kg": 44.0
+    },
+    {
+      "date": "2026-12-04",
+      "market": "110001",
+      "market_name": "서울가락",
+      "product": "깻잎",
+      "variety": "깻잎순",
+      "standard": "5.000kg상자",
+      "kg_per_package": 5.0,
+      "price_kg": 6375,
+      "trade_count": 9,
+      "quantity_kg": 45.0
     },
     {
       "date": "2026-12-04",
@@ -115962,8 +115974,8 @@
       "standard": "6.000kg상자",
       "kg_per_package": 6.0,
       "price_kg": 1417,
-      "trade_count": 1,
-      "quantity_kg": 6.0
+      "trade_count": 10,
+      "quantity_kg": 60.0
     },
     {
       "date": "2026-12-04",
@@ -115974,8 +115986,8 @@
       "standard": "7.000kg상자",
       "kg_per_package": 7.0,
       "price_kg": 3626,
-      "trade_count": 2,
-      "quantity_kg": 14.0
+      "trade_count": 29,
+      "quantity_kg": 203.0
     },
     {
       "date": "2026-12-04",
@@ -115985,9 +115997,33 @@
       "variety": "깻잎순",
       "standard": "8.000kg상자",
       "kg_per_package": 8.0,
-      "price_kg": 3625,
-      "trade_count": 17,
-      "quantity_kg": 496.0
+      "price_kg": 3750,
+      "trade_count": 206,
+      "quantity_kg": 5536.0
+    },
+    {
+      "date": "2026-12-04",
+      "market": "110001",
+      "market_name": "서울가락",
+      "product": "꽈리고추",
+      "variety": "꽈리고추(일반)",
+      "standard": "10.000kg상자",
+      "kg_per_package": 10.0,
+      "price_kg": 2750,
+      "trade_count": 9,
+      "quantity_kg": 90.0
+    },
+    {
+      "date": "2026-12-04",
+      "market": "110001",
+      "market_name": "서울가락",
+      "product": "꽈리고추",
+      "variety": "꽈리고추(일반)",
+      "standard": "2.000kg상자",
+      "kg_per_package": 2.0,
+      "price_kg": 4000,
+      "trade_count": 9,
+      "quantity_kg": 18.0
     },
     {
       "date": "2026-12-04",
@@ -116010,8 +116046,8 @@
       "standard": "3.000kg상자",
       "kg_per_package": 3.0,
       "price_kg": 4250,
-      "trade_count": 2,
-      "quantity_kg": 6.0
+      "trade_count": 38,
+      "quantity_kg": 114.0
     },
     {
       "date": "2026-12-04",
@@ -116022,8 +116058,8 @@
       "standard": "3.500kg상자",
       "kg_per_package": 3.5,
       "price_kg": 4126,
-      "trade_count": 1,
-      "quantity_kg": 3.5
+      "trade_count": 10,
+      "quantity_kg": 35.0
     },
     {
       "date": "2026-12-04",
@@ -116033,9 +116069,9 @@
       "variety": "꽈리고추(일반)",
       "standard": "3.800kg상자",
       "kg_per_package": 3.8,
-      "price_kg": 3750,
-      "trade_count": 2,
-      "quantity_kg": 7.6
+      "price_kg": 2500,
+      "trade_count": 11,
+      "quantity_kg": 41.8
     },
     {
       "date": "2026-12-04",
@@ -116045,9 +116081,9 @@
       "variety": "꽈리고추(일반)",
       "standard": "4.000kg상자",
       "kg_per_package": 4.0,
-      "price_kg": 4500,
-      "trade_count": 130,
-      "quantity_kg": 11752.0
+      "price_kg": 4375,
+      "trade_count": 1894,
+      "quantity_kg": 167308.0
     },
     {
       "date": "2026-12-04",
@@ -116058,8 +116094,20 @@
       "standard": "4.000kg파렛트",
       "kg_per_package": 4.0,
       "price_kg": 4250,
-      "trade_count": 4,
-      "quantity_kg": 1476.0
+      "trade_count": 40,
+      "quantity_kg": 14760.0
+    },
+    {
+      "date": "2026-12-04",
+      "market": "110001",
+      "market_name": "서울가락",
+      "product": "꽈리고추",
+      "variety": "꽈리고추(일반)",
+      "standard": "4.500kg상자",
+      "kg_per_package": 4.5,
+      "price_kg": 4000,
+      "trade_count": 9,
+      "quantity_kg": 40.5
     },
     {
       "date": "2026-12-04",
@@ -116070,8 +116118,8 @@
       "standard": "5.000kg상자",
       "kg_per_package": 5.0,
       "price_kg": 4250,
-      "trade_count": 3,
-      "quantity_kg": 40.0
+      "trade_count": 48,
+      "quantity_kg": 535.0
     },
     {
       "date": "2026-12-04",
@@ -116082,8 +116130,8 @@
       "standard": "10.000kg상자",
       "kg_per_package": 10.0,
       "price_kg": 600,
-      "trade_count": 33,
-      "quantity_kg": 38000.0
+      "trade_count": 375,
+      "quantity_kg": 425000.0
     },
     {
       "date": "2026-12-04",
@@ -116094,8 +116142,8 @@
       "standard": "10.000kg파렛트",
       "kg_per_package": 10.0,
       "price_kg": 1850,
-      "trade_count": 1,
-      "quantity_kg": 600.0
+      "trade_count": 10,
+      "quantity_kg": 6000.0
     },
     {
       "date": "2026-12-04",
@@ -116106,8 +116154,8 @@
       "standard": "20.000kg.",
       "kg_per_package": 20.0,
       "price_kg": 850,
-      "trade_count": 1,
-      "quantity_kg": 620.0
+      "trade_count": 10,
+      "quantity_kg": 6200.0
     },
     {
       "date": "2026-12-04",
@@ -116118,8 +116166,8 @@
       "standard": "20.000kg상자",
       "kg_per_package": 20.0,
       "price_kg": 2100,
-      "trade_count": 15,
-      "quantity_kg": 15260.0
+      "trade_count": 150,
+      "quantity_kg": 152600.0
     },
     {
       "date": "2026-12-04",
@@ -116130,8 +116178,8 @@
       "standard": "20.000kg파렛트",
       "kg_per_package": 20.0,
       "price_kg": 2200,
-      "trade_count": 13,
-      "quantity_kg": 16840.0
+      "trade_count": 130,
+      "quantity_kg": 168400.0
     },
     {
       "date": "2026-12-04",
@@ -116142,8 +116190,8 @@
       "standard": "10.000kg그물망",
       "kg_per_package": 10.0,
       "price_kg": 1540,
-      "trade_count": 144,
-      "quantity_kg": 290040.0
+      "trade_count": 1440,
+      "quantity_kg": 2900400.0
     },
     {
       "date": "2026-12-04",
@@ -116154,8 +116202,32 @@
       "standard": "10.000kg단",
       "kg_per_package": 10.0,
       "price_kg": 2000,
-      "trade_count": 8,
-      "quantity_kg": 7140.0
+      "trade_count": 80,
+      "quantity_kg": 71400.0
+    },
+    {
+      "date": "2026-12-04",
+      "market": "110001",
+      "market_name": "서울가락",
+      "product": "대파",
+      "variety": "대파(일반)",
+      "standard": "10.000kg봉지",
+      "kg_per_package": 10.0,
+      "price_kg": 1400,
+      "trade_count": 9,
+      "quantity_kg": 1620.0
+    },
+    {
+      "date": "2026-12-04",
+      "market": "110001",
+      "market_name": "서울가락",
+      "product": "대파",
+      "variety": "대파(일반)",
+      "standard": "10.000kg비닐봉지",
+      "kg_per_package": 10.0,
+      "price_kg": 1305,
+      "trade_count": 72,
+      "quantity_kg": 18810.0
     },
     {
       "date": "2026-12-04",
@@ -116165,9 +116237,9 @@
       "variety": "대파(일반)",
       "standard": "10.000kg상자",
       "kg_per_package": 10.0,
-      "price_kg": 2040,
-      "trade_count": 2,
-      "quantity_kg": 3100.0
+      "price_kg": 1950,
+      "trade_count": 29,
+      "quantity_kg": 33880.0
     },
     {
       "date": "2026-12-04",
@@ -116178,8 +116250,8 @@
       "standard": "10.000kg파렛트",
       "kg_per_package": 10.0,
       "price_kg": 1640,
-      "trade_count": 12,
-      "quantity_kg": 6000.0
+      "trade_count": 120,
+      "quantity_kg": 60000.0
     },
     {
       "date": "2026-12-04",
@@ -116190,8 +116262,8 @@
       "standard": "7.000kg상자",
       "kg_per_package": 7.0,
       "price_kg": 1571,
-      "trade_count": 3,
-      "quantity_kg": 350.0
+      "trade_count": 30,
+      "quantity_kg": 3500.0
     },
     {
       "date": "2026-12-04",
@@ -116202,8 +116274,8 @@
       "standard": "2.000kg상자",
       "kg_per_package": 2.0,
       "price_kg": 4825,
-      "trade_count": 2,
-      "quantity_kg": 60.0
+      "trade_count": 20,
+      "quantity_kg": 600.0
     },
     {
       "date": "2026-12-04",
@@ -116214,8 +116286,8 @@
       "standard": "3.000kg그물망",
       "kg_per_package": 3.0,
       "price_kg": 2433,
-      "trade_count": 6,
-      "quantity_kg": 189.0
+      "trade_count": 60,
+      "quantity_kg": 1890.0
     },
     {
       "date": "2026-12-04",
@@ -116226,8 +116298,8 @@
       "standard": "4.000kg비닐봉지",
       "kg_per_package": 4.0,
       "price_kg": 2200,
-      "trade_count": 13,
-      "quantity_kg": 1408.0
+      "trade_count": 130,
+      "quantity_kg": 14080.0
     },
     {
       "date": "2026-12-04",
@@ -116238,8 +116310,8 @@
       "standard": "4.000kg상자",
       "kg_per_package": 4.0,
       "price_kg": 6875,
-      "trade_count": 92,
-      "quantity_kg": 26656.0
+      "trade_count": 920,
+      "quantity_kg": 266560.0
     },
     {
       "date": "2026-12-04",
@@ -116250,8 +116322,8 @@
       "standard": "13.000kg.",
       "kg_per_package": 13.0,
       "price_kg": 8923,
-      "trade_count": 19,
-      "quantity_kg": 2470.0
+      "trade_count": 190,
+      "quantity_kg": 24700.0
     },
     {
       "date": "2026-12-04",
@@ -116262,8 +116334,20 @@
       "standard": "13.000kg포",
       "kg_per_package": 13.0,
       "price_kg": 5538,
-      "trade_count": 28,
-      "quantity_kg": 5915.0
+      "trade_count": 280,
+      "quantity_kg": 59150.0
+    },
+    {
+      "date": "2026-12-04",
+      "market": "110001",
+      "market_name": "서울가락",
+      "product": "미나리",
+      "variety": "미나리(일반)",
+      "standard": "4.000kg상자",
+      "kg_per_package": 4.0,
+      "price_kg": 12000,
+      "trade_count": 99,
+      "quantity_kg": 5508.0
     },
     {
       "date": "2026-12-04",
@@ -116274,8 +116358,8 @@
       "standard": "8.000kg.",
       "kg_per_package": 8.0,
       "price_kg": 9438,
-      "trade_count": 20,
-      "quantity_kg": 2224.0
+      "trade_count": 200,
+      "quantity_kg": 22240.0
     },
     {
       "date": "2026-12-04",
@@ -116286,8 +116370,8 @@
       "standard": "8.000kg단",
       "kg_per_package": 8.0,
       "price_kg": 8562,
-      "trade_count": 6,
-      "quantity_kg": 360.0
+      "trade_count": 60,
+      "quantity_kg": 3600.0
     },
     {
       "date": "2026-12-04",
@@ -116298,8 +116382,8 @@
       "standard": "8.000kg포",
       "kg_per_package": 8.0,
       "price_kg": 8688,
-      "trade_count": 34,
-      "quantity_kg": 4520.0
+      "trade_count": 340,
+      "quantity_kg": 45200.0
     },
     {
       "date": "2026-12-04",
@@ -116310,8 +116394,8 @@
       "standard": "10.000kg상자",
       "kg_per_package": 10.0,
       "price_kg": 1500,
-      "trade_count": 25,
-      "quantity_kg": 6900.0
+      "trade_count": 259,
+      "quantity_kg": 72600.0
     },
     {
       "date": "2026-12-04",
@@ -116322,8 +116406,8 @@
       "standard": "10.000kg파렛트",
       "kg_per_package": 10.0,
       "price_kg": 1050,
-      "trade_count": 8,
-      "quantity_kg": 3450.0
+      "trade_count": 80,
+      "quantity_kg": 34500.0
     },
     {
       "date": "2026-12-04",
@@ -116334,8 +116418,8 @@
       "standard": "2.000kg상자",
       "kg_per_package": 2.0,
       "price_kg": 3750,
-      "trade_count": 9,
-      "quantity_kg": 244.0
+      "trade_count": 90,
+      "quantity_kg": 2440.0
     },
     {
       "date": "2026-12-04",
@@ -116346,8 +116430,8 @@
       "standard": "2.000kg상자",
       "kg_per_package": 2.0,
       "price_kg": 4500,
-      "trade_count": 40,
-      "quantity_kg": 470.0
+      "trade_count": 400,
+      "quantity_kg": 4700.0
     },
     {
       "date": "2026-12-04",
@@ -116358,8 +116442,8 @@
       "standard": "4.000kg상자",
       "kg_per_package": 4.0,
       "price_kg": 2750,
-      "trade_count": 18,
-      "quantity_kg": 1132.0
+      "trade_count": 180,
+      "quantity_kg": 11320.0
     },
     {
       "date": "2026-12-04",
@@ -116441,9 +116525,9 @@
       "variety": "부추(일반)",
       "standard": "0.500kg단",
       "kg_per_package": 0.5,
-      "price_kg": 9400,
-      "trade_count": 221,
-      "quantity_kg": 39254.5
+      "price_kg": 9300,
+      "trade_count": 2300,
+      "quantity_kg": 403169.5
     },
     {
       "date": "2026-12-04",
@@ -116454,8 +116538,8 @@
       "standard": "0.500kg상자",
       "kg_per_package": 0.5,
       "price_kg": 7200,
-      "trade_count": 24,
-      "quantity_kg": 3676.0
+      "trade_count": 240,
+      "quantity_kg": 36760.0
     },
     {
       "date": "2026-12-04",
@@ -116466,8 +116550,20 @@
       "standard": "0.200kg단",
       "kg_per_package": 0.2,
       "price_kg": 38625,
-      "trade_count": 18,
-      "quantity_kg": 585.6
+      "trade_count": 180,
+      "quantity_kg": 5856.0
+    },
+    {
+      "date": "2026-12-04",
+      "market": "110001",
+      "market_name": "서울가락",
+      "product": "부추",
+      "variety": "영양부추",
+      "standard": "4.000kg상자",
+      "kg_per_package": 4.0,
+      "price_kg": 7500,
+      "trade_count": 9,
+      "quantity_kg": 180.0
     },
     {
       "date": "2026-12-04",
@@ -116478,8 +116574,8 @@
       "standard": "10.000kg상자",
       "kg_per_package": 10.0,
       "price_kg": 465,
-      "trade_count": 2,
-      "quantity_kg": 550.0
+      "trade_count": 20,
+      "quantity_kg": 5500.0
     },
     {
       "date": "2026-12-04",
@@ -116489,9 +116585,9 @@
       "variety": "알배기",
       "standard": "8.000kg상자",
       "kg_per_package": 8.0,
-      "price_kg": 1456,
-      "trade_count": 182,
-      "quantity_kg": 79656.0
+      "price_kg": 1462,
+      "trade_count": 1829,
+      "quantity_kg": 800160.0
     },
     {
       "date": "2026-12-04",
@@ -116502,8 +116598,8 @@
       "standard": "8.000kg파렛트",
       "kg_per_package": 8.0,
       "price_kg": 888,
-      "trade_count": 3,
-      "quantity_kg": 1688.0
+      "trade_count": 30,
+      "quantity_kg": 16880.0
     },
     {
       "date": "2026-12-04",
@@ -116514,8 +116610,8 @@
       "standard": "2.000kg상자",
       "kg_per_package": 2.0,
       "price_kg": 12250,
-      "trade_count": 5,
-      "quantity_kg": 52.0
+      "trade_count": 50,
+      "quantity_kg": 520.0
     },
     {
       "date": "2026-12-04",
@@ -116526,8 +116622,8 @@
       "standard": "10.500kg상자",
       "kg_per_package": 10.5,
       "price_kg": 6000,
-      "trade_count": 1,
-      "quantity_kg": 31.5
+      "trade_count": 10,
+      "quantity_kg": 315.0
     },
     {
       "date": "2026-12-04",
@@ -116538,8 +116634,8 @@
       "standard": "8.000kg상자",
       "kg_per_package": 8.0,
       "price_kg": 3031,
-      "trade_count": 24,
-      "quantity_kg": 7408.0
+      "trade_count": 240,
+      "quantity_kg": 74080.0
     },
     {
       "date": "2026-12-04",
@@ -116550,8 +116646,8 @@
       "standard": "6.000kg상자",
       "kg_per_package": 6.0,
       "price_kg": 917,
-      "trade_count": 1,
-      "quantity_kg": 6.0
+      "trade_count": 10,
+      "quantity_kg": 60.0
     },
     {
       "date": "2026-12-04",
@@ -116561,9 +116657,9 @@
       "variety": "브로콜리(일반)",
       "standard": "8.000kg상자",
       "kg_per_package": 8.0,
-      "price_kg": 2875,
-      "trade_count": 193,
-      "quantity_kg": 18952.0
+      "price_kg": 2812,
+      "trade_count": 2110,
+      "quantity_kg": 205216.0
     },
     {
       "date": "2026-12-04",
@@ -116574,8 +116670,8 @@
       "standard": "15.000kg상자",
       "kg_per_package": 15.0,
       "price_kg": 333,
-      "trade_count": 4,
-      "quantity_kg": 5235.0
+      "trade_count": 40,
+      "quantity_kg": 52350.0
     },
     {
       "date": "2026-12-04",
@@ -116586,8 +116682,8 @@
       "standard": "8.000kg그물망",
       "kg_per_package": 8.0,
       "price_kg": 550,
-      "trade_count": 186,
-      "quantity_kg": 268568.0
+      "trade_count": 1878,
+      "quantity_kg": 2737520.0
     },
     {
       "date": "2026-12-04",
@@ -116598,8 +116694,8 @@
       "standard": "8.000kg파렛트",
       "kg_per_package": 8.0,
       "price_kg": 475,
-      "trade_count": 8,
-      "quantity_kg": 6640.0
+      "trade_count": 80,
+      "quantity_kg": 66400.0
     },
     {
       "date": "2026-12-04",
@@ -116610,8 +116706,8 @@
       "standard": "10.000kg상자",
       "kg_per_package": 10.0,
       "price_kg": 650,
-      "trade_count": 1,
-      "quantity_kg": 270.0
+      "trade_count": 10,
+      "quantity_kg": 2700.0
     },
     {
       "date": "2026-12-04",
@@ -116622,8 +116718,8 @@
       "standard": "15.000kg상자",
       "kg_per_package": 15.0,
       "price_kg": 800,
-      "trade_count": 36,
-      "quantity_kg": 9840.0
+      "trade_count": 360,
+      "quantity_kg": 98400.0
     },
     {
       "date": "2026-12-04",
@@ -116634,8 +116730,8 @@
       "standard": "15.000kg파렛트",
       "kg_per_package": 15.0,
       "price_kg": 900,
-      "trade_count": 7,
-      "quantity_kg": 3135.0
+      "trade_count": 70,
+      "quantity_kg": 31350.0
     },
     {
       "date": "2026-12-04",
@@ -116646,8 +116742,8 @@
       "standard": "8.000kg상자",
       "kg_per_package": 8.0,
       "price_kg": 2000,
-      "trade_count": 60,
-      "quantity_kg": 2744.0
+      "trade_count": 600,
+      "quantity_kg": 27440.0
     },
     {
       "date": "2026-12-04",
@@ -116658,8 +116754,8 @@
       "standard": "10.000kg상자",
       "kg_per_package": 10.0,
       "price_kg": 750,
-      "trade_count": 1,
-      "quantity_kg": 620.0
+      "trade_count": 10,
+      "quantity_kg": 6200.0
     },
     {
       "date": "2026-12-04",
@@ -116670,8 +116766,8 @@
       "standard": "15.000kg상자",
       "kg_per_package": 15.0,
       "price_kg": 733,
-      "trade_count": 32,
-      "quantity_kg": 6825.0
+      "trade_count": 437,
+      "quantity_kg": 95925.0
     },
     {
       "date": "2026-12-04",
@@ -116682,8 +116778,8 @@
       "standard": "12.000kg파렛트",
       "kg_per_package": 12.0,
       "price_kg": 862,
-      "trade_count": 4,
-      "quantity_kg": 7140.0
+      "trade_count": 40,
+      "quantity_kg": 71400.0
     },
     {
       "date": "2026-12-04",
@@ -116694,8 +116790,8 @@
       "standard": "15.000kg파렛트",
       "kg_per_package": 15.0,
       "price_kg": 1253,
-      "trade_count": 29,
-      "quantity_kg": 38910.0
+      "trade_count": 290,
+      "quantity_kg": 389100.0
     },
     {
       "date": "2026-12-04",
@@ -116706,8 +116802,8 @@
       "standard": "10.000kg상자",
       "kg_per_package": 10.0,
       "price_kg": 1800,
-      "trade_count": 4,
-      "quantity_kg": 2900.0
+      "trade_count": 40,
+      "quantity_kg": 29000.0
     },
     {
       "date": "2026-12-04",
@@ -116718,8 +116814,8 @@
       "standard": "15.000kg그물망",
       "kg_per_package": 15.0,
       "price_kg": 1260,
-      "trade_count": 32,
-      "quantity_kg": 45000.0
+      "trade_count": 320,
+      "quantity_kg": 450000.0
     },
     {
       "date": "2026-12-04",
@@ -116730,8 +116826,8 @@
       "standard": "10.000kg상자",
       "kg_per_package": 10.0,
       "price_kg": 1450,
-      "trade_count": 9,
-      "quantity_kg": 6800.0
+      "trade_count": 90,
+      "quantity_kg": 68000.0
     },
     {
       "date": "2026-12-04",
@@ -116742,8 +116838,8 @@
       "standard": "12.000kg그물망",
       "kg_per_package": 12.0,
       "price_kg": 1008,
-      "trade_count": 77,
-      "quantity_kg": 128028.0
+      "trade_count": 797,
+      "quantity_kg": 1317000.0
     },
     {
       "date": "2026-12-04",
@@ -116754,8 +116850,8 @@
       "standard": "15.000kg그물망",
       "kg_per_package": 15.0,
       "price_kg": 1287,
-      "trade_count": 103,
-      "quantity_kg": 202425.0
+      "trade_count": 1066,
+      "quantity_kg": 2085000.0
     },
     {
       "date": "2026-12-04",
@@ -116766,8 +116862,8 @@
       "standard": "10.000kg상자",
       "kg_per_package": 10.0,
       "price_kg": 3000,
-      "trade_count": 1,
-      "quantity_kg": 10.0
+      "trade_count": 28,
+      "quantity_kg": 280.0
     },
     {
       "date": "2026-12-04",
@@ -116778,8 +116874,8 @@
       "standard": "15.000kg상자",
       "kg_per_package": 15.0,
       "price_kg": 300,
-      "trade_count": 4,
-      "quantity_kg": 255.0
+      "trade_count": 40,
+      "quantity_kg": 2550.0
     },
     {
       "date": "2026-12-04",
@@ -116789,9 +116885,9 @@
       "variety": "백다다기",
       "standard": "10.000kg상자",
       "kg_per_package": 10.0,
-      "price_kg": 3600,
-      "trade_count": 298,
-      "quantity_kg": 40980.0
+      "price_kg": 3550,
+      "trade_count": 3700,
+      "quantity_kg": 476040.0
     },
     {
       "date": "2026-12-04",
@@ -116802,8 +116898,8 @@
       "standard": "15.000kg상자",
       "kg_per_package": 15.0,
       "price_kg": 1817,
-      "trade_count": 2,
-      "quantity_kg": 75.0
+      "trade_count": 20,
+      "quantity_kg": 750.0
     },
     {
       "date": "2026-12-04",
@@ -116813,9 +116909,9 @@
       "variety": "백다다기",
       "standard": "18.000kg상자",
       "kg_per_package": 18.0,
-      "price_kg": 3389,
-      "trade_count": 461,
-      "quantity_kg": 74970.0
+      "price_kg": 3500,
+      "trade_count": 5348,
+      "quantity_kg": 822762.0
     },
     {
       "date": "2026-12-04",
@@ -116826,8 +116922,8 @@
       "standard": "18.000kg파렛트",
       "kg_per_package": 18.0,
       "price_kg": 3417,
-      "trade_count": 3,
-      "quantity_kg": 3474.0
+      "trade_count": 30,
+      "quantity_kg": 34740.0
     },
     {
       "date": "2026-12-04",
@@ -116838,8 +116934,8 @@
       "standard": "8.000kg비닐봉지",
       "kg_per_package": 8.0,
       "price_kg": 1969,
-      "trade_count": 2,
-      "quantity_kg": 72.0
+      "trade_count": 20,
+      "quantity_kg": 720.0
     },
     {
       "date": "2026-12-04",
@@ -116850,8 +116946,8 @@
       "standard": "5.000kg상자",
       "kg_per_package": 5.0,
       "price_kg": 5800,
-      "trade_count": 2,
-      "quantity_kg": 140.0
+      "trade_count": 20,
+      "quantity_kg": 1400.0
     },
     {
       "date": "2026-12-04",
@@ -116861,9 +116957,9 @@
       "variety": "취청",
       "standard": "10.000kg상자",
       "kg_per_package": 10.0,
-      "price_kg": 3700,
-      "trade_count": 63,
-      "quantity_kg": 9400.0
+      "price_kg": 4000,
+      "trade_count": 990,
+      "quantity_kg": 134230.0
     },
     {
       "date": "2026-12-04",
@@ -116874,8 +116970,20 @@
       "standard": "10.000kg파렛트",
       "kg_per_package": 10.0,
       "price_kg": 3950,
-      "trade_count": 2,
-      "quantity_kg": 680.0
+      "trade_count": 20,
+      "quantity_kg": 6800.0
+    },
+    {
+      "date": "2026-12-04",
+      "market": "110001",
+      "market_name": "서울가락",
+      "product": "오이",
+      "variety": "취청",
+      "standard": "20.000kg상자",
+      "kg_per_package": 20.0,
+      "price_kg": 3000,
+      "trade_count": 9,
+      "quantity_kg": 720.0
     },
     {
       "date": "2026-12-04",
@@ -116885,9 +116993,9 @@
       "variety": "오이고추",
       "standard": "10.000kg상자",
       "kg_per_package": 10.0,
-      "price_kg": 1700,
-      "trade_count": 113,
-      "quantity_kg": 16140.0
+      "price_kg": 1600,
+      "trade_count": 1553,
+      "quantity_kg": 230790.0
     },
     {
       "date": "2026-12-04",
@@ -116898,8 +117006,8 @@
       "standard": "12.000kg상자",
       "kg_per_package": 12.0,
       "price_kg": 2075,
-      "trade_count": 2,
-      "quantity_kg": 24.0
+      "trade_count": 20,
+      "quantity_kg": 240.0
     },
     {
       "date": "2026-12-04",
@@ -116922,8 +117030,8 @@
       "standard": "14.000kg상자",
       "kg_per_package": 14.0,
       "price_kg": 2200,
-      "trade_count": 2,
-      "quantity_kg": 28.0
+      "trade_count": 20,
+      "quantity_kg": 280.0
     },
     {
       "date": "2026-12-04",
@@ -116934,8 +117042,8 @@
       "standard": "3.600kg상자",
       "kg_per_package": 3.6,
       "price_kg": 3611,
-      "trade_count": 26,
-      "quantity_kg": 1962.0
+      "trade_count": 404,
+      "quantity_kg": 33908.4
     },
     {
       "date": "2026-12-04",
@@ -116945,9 +117053,9 @@
       "variety": "오이고추",
       "standard": "4.000kg상자",
       "kg_per_package": 4.0,
-      "price_kg": 1900,
-      "trade_count": 5,
-      "quantity_kg": 32.0
+      "price_kg": 2000,
+      "trade_count": 50,
+      "quantity_kg": 248.0
     },
     {
       "date": "2026-12-04",
@@ -116958,8 +117066,8 @@
       "standard": "5.000kg상자",
       "kg_per_package": 5.0,
       "price_kg": 1200,
-      "trade_count": 1,
-      "quantity_kg": 5.0
+      "trade_count": 10,
+      "quantity_kg": 50.0
     },
     {
       "date": "2026-12-04",
@@ -116970,8 +117078,8 @@
       "standard": "6.000kg상자",
       "kg_per_package": 6.0,
       "price_kg": 1850,
-      "trade_count": 3,
-      "quantity_kg": 18.0
+      "trade_count": 12,
+      "quantity_kg": 72.0
     },
     {
       "date": "2026-12-04",
@@ -116982,8 +117090,8 @@
       "standard": "7.000kg상자",
       "kg_per_package": 7.0,
       "price_kg": 800,
-      "trade_count": 1,
-      "quantity_kg": 7.0
+      "trade_count": 19,
+      "quantity_kg": 133.0
     },
     {
       "date": "2026-12-04",
@@ -116994,8 +117102,8 @@
       "standard": "8.000kg상자",
       "kg_per_package": 8.0,
       "price_kg": 1750,
-      "trade_count": 2,
-      "quantity_kg": 16.0
+      "trade_count": 20,
+      "quantity_kg": 160.0
     },
     {
       "date": "2026-12-04",
@@ -117006,8 +117114,8 @@
       "standard": "9.000kg상자",
       "kg_per_package": 9.0,
       "price_kg": 1411,
-      "trade_count": 4,
-      "quantity_kg": 144.0
+      "trade_count": 40,
+      "quantity_kg": 1440.0
     },
     {
       "date": "2026-12-04",
@@ -117018,8 +117126,8 @@
       "standard": "16.000kg상자",
       "kg_per_package": 16.0,
       "price_kg": 781,
-      "trade_count": 15,
-      "quantity_kg": 2144.0
+      "trade_count": 150,
+      "quantity_kg": 21440.0
     },
     {
       "date": "2026-12-04",
@@ -117030,8 +117138,8 @@
       "standard": "8.000kg상자",
       "kg_per_package": 8.0,
       "price_kg": 938,
-      "trade_count": 65,
-      "quantity_kg": 11520.0
+      "trade_count": 668,
+      "quantity_kg": 116640.0
     },
     {
       "date": "2026-12-04",
@@ -117042,8 +117150,20 @@
       "standard": "8.000kg파렛트",
       "kg_per_package": 8.0,
       "price_kg": 812,
-      "trade_count": 11,
-      "quantity_kg": 5056.0
+      "trade_count": 110,
+      "quantity_kg": 50560.0
+    },
+    {
+      "date": "2026-12-04",
+      "market": "110001",
+      "market_name": "서울가락",
+      "product": "쪽파",
+      "variety": "깐쪽파",
+      "standard": "1.000kg단",
+      "kg_per_package": 1.0,
+      "price_kg": 6800,
+      "trade_count": 162,
+      "quantity_kg": 8208.0
     },
     {
       "date": "2026-12-04",
@@ -117054,8 +117174,8 @@
       "standard": "10.000kg상자",
       "kg_per_package": 10.0,
       "price_kg": 6400,
-      "trade_count": 352,
-      "quantity_kg": 24240.0
+      "trade_count": 3538,
+      "quantity_kg": 242760.0
     },
     {
       "date": "2026-12-04",
@@ -117066,8 +117186,8 @@
       "standard": "11.000kg상자",
       "kg_per_package": 11.0,
       "price_kg": 6773,
-      "trade_count": 12,
-      "quantity_kg": 143.0
+      "trade_count": 120,
+      "quantity_kg": 1430.0
     },
     {
       "date": "2026-12-04",
@@ -117078,8 +117198,8 @@
       "standard": "12.000kg상자",
       "kg_per_package": 12.0,
       "price_kg": 5917,
-      "trade_count": 17,
-      "quantity_kg": 252.0
+      "trade_count": 170,
+      "quantity_kg": 2520.0
     },
     {
       "date": "2026-12-04",
@@ -117090,8 +117210,8 @@
       "standard": "13.000kg상자",
       "kg_per_package": 13.0,
       "price_kg": 4154,
-      "trade_count": 2,
-      "quantity_kg": 39.0
+      "trade_count": 20,
+      "quantity_kg": 390.0
     },
     {
       "date": "2026-12-04",
@@ -117102,8 +117222,8 @@
       "standard": "14.000kg상자",
       "kg_per_package": 14.0,
       "price_kg": 5500,
-      "trade_count": 2,
-      "quantity_kg": 28.0
+      "trade_count": 20,
+      "quantity_kg": 280.0
     },
     {
       "date": "2026-12-04",
@@ -117114,8 +117234,8 @@
       "standard": "15.000kg상자",
       "kg_per_package": 15.0,
       "price_kg": 4800,
-      "trade_count": 1,
-      "quantity_kg": 15.0
+      "trade_count": 10,
+      "quantity_kg": 150.0
     },
     {
       "date": "2026-12-04",
@@ -117126,8 +117246,8 @@
       "standard": "5.000kg상자",
       "kg_per_package": 5.0,
       "price_kg": 7400,
-      "trade_count": 6,
-      "quantity_kg": 30.0
+      "trade_count": 60,
+      "quantity_kg": 300.0
     },
     {
       "date": "2026-12-04",
@@ -117138,8 +117258,8 @@
       "standard": "6.000kg상자",
       "kg_per_package": 6.0,
       "price_kg": 6000,
-      "trade_count": 9,
-      "quantity_kg": 72.0
+      "trade_count": 90,
+      "quantity_kg": 720.0
     },
     {
       "date": "2026-12-04",
@@ -117150,8 +117270,8 @@
       "standard": "7.000kg상자",
       "kg_per_package": 7.0,
       "price_kg": 5429,
-      "trade_count": 8,
-      "quantity_kg": 56.0
+      "trade_count": 80,
+      "quantity_kg": 560.0
     },
     {
       "date": "2026-12-04",
@@ -117162,8 +117282,8 @@
       "standard": "8.000kg상자",
       "kg_per_package": 8.0,
       "price_kg": 8875,
-      "trade_count": 3,
-      "quantity_kg": 24.0
+      "trade_count": 30,
+      "quantity_kg": 240.0
     },
     {
       "date": "2026-12-04",
@@ -117174,8 +117294,20 @@
       "standard": "9.000kg상자",
       "kg_per_package": 9.0,
       "price_kg": 6944,
-      "trade_count": 2,
-      "quantity_kg": 18.0
+      "trade_count": 20,
+      "quantity_kg": 180.0
+    },
+    {
+      "date": "2026-12-04",
+      "market": "110001",
+      "market_name": "서울가락",
+      "product": "쪽파",
+      "variety": "쪽파(일반)",
+      "standard": "0.500kg단",
+      "kg_per_package": 0.5,
+      "price_kg": 4600,
+      "trade_count": 9,
+      "quantity_kg": 90.0
     },
     {
       "date": "2026-12-04",
@@ -117186,8 +117318,8 @@
       "standard": "10.000kg상자",
       "kg_per_package": 10.0,
       "price_kg": 3900,
-      "trade_count": 210,
-      "quantity_kg": 30130.0
+      "trade_count": 2100,
+      "quantity_kg": 301300.0
     },
     {
       "date": "2026-12-04",
@@ -117198,8 +117330,8 @@
       "standard": "10.000kg파렛트",
       "kg_per_package": 10.0,
       "price_kg": 2850,
-      "trade_count": 2,
-      "quantity_kg": 640.0
+      "trade_count": 20,
+      "quantity_kg": 6400.0
     },
     {
       "date": "2026-12-04",
@@ -117210,8 +117342,8 @@
       "standard": "12.000kg상자",
       "kg_per_package": 12.0,
       "price_kg": 3250,
-      "trade_count": 1,
-      "quantity_kg": 12.0
+      "trade_count": 10,
+      "quantity_kg": 120.0
     },
     {
       "date": "2026-12-04",
@@ -117222,8 +117354,8 @@
       "standard": "13.000kg상자",
       "kg_per_package": 13.0,
       "price_kg": 5846,
-      "trade_count": 1,
-      "quantity_kg": 13.0
+      "trade_count": 10,
+      "quantity_kg": 130.0
     },
     {
       "date": "2026-12-04",
@@ -117234,8 +117366,8 @@
       "standard": "7.000kg상자",
       "kg_per_package": 7.0,
       "price_kg": 2000,
-      "trade_count": 1,
-      "quantity_kg": 7.0
+      "trade_count": 10,
+      "quantity_kg": 70.0
     },
     {
       "date": "2026-12-04",
@@ -117246,8 +117378,8 @@
       "standard": "8.000kg상자",
       "kg_per_package": 8.0,
       "price_kg": 4125,
-      "trade_count": 2,
-      "quantity_kg": 16.0
+      "trade_count": 20,
+      "quantity_kg": 160.0
     },
     {
       "date": "2026-12-04",
@@ -117258,8 +117390,8 @@
       "standard": "4.000kg상자",
       "kg_per_package": 4.0,
       "price_kg": 4225,
-      "trade_count": 344,
-      "quantity_kg": 51408.0
+      "trade_count": 3457,
+      "quantity_kg": 517640.0
     },
     {
       "date": "2026-12-04",
@@ -117269,9 +117401,9 @@
       "variety": "청양",
       "standard": "10.000kg상자",
       "kg_per_package": 10.0,
-      "price_kg": 5100,
-      "trade_count": 296,
-      "quantity_kg": 46090.0
+      "price_kg": 5200,
+      "trade_count": 4202,
+      "quantity_kg": 616780.0
     },
     {
       "date": "2026-12-04",
@@ -117281,9 +117413,21 @@
       "variety": "청양",
       "standard": "11.000kg상자",
       "kg_per_package": 11.0,
-      "price_kg": 5105,
-      "trade_count": 2,
-      "quantity_kg": 33.0
+      "price_kg": 5200,
+      "trade_count": 65,
+      "quantity_kg": 825.0
+    },
+    {
+      "date": "2026-12-04",
+      "market": "110001",
+      "market_name": "서울가락",
+      "product": "청양고추",
+      "variety": "청양",
+      "standard": "12.000kg상자",
+      "kg_per_package": 12.0,
+      "price_kg": 5200,
+      "trade_count": 9,
+      "quantity_kg": 108.0
     },
     {
       "date": "2026-12-04",
@@ -117305,9 +117449,9 @@
       "variety": "청양",
       "standard": "4.000kg상자",
       "kg_per_package": 4.0,
-      "price_kg": 5100,
-      "trade_count": 13,
-      "quantity_kg": 64.0
+      "price_kg": 5200,
+      "trade_count": 130,
+      "quantity_kg": 604.0
     },
     {
       "date": "2026-12-04",
@@ -117318,8 +117462,8 @@
       "standard": "4.500kg상자",
       "kg_per_package": 4.5,
       "price_kg": 4651,
-      "trade_count": 1,
-      "quantity_kg": 4.5
+      "trade_count": 10,
+      "quantity_kg": 45.0
     },
     {
       "date": "2026-12-04",
@@ -117330,8 +117474,8 @@
       "standard": "5.000kg상자",
       "kg_per_package": 5.0,
       "price_kg": 5050,
-      "trade_count": 1,
-      "quantity_kg": 5.0
+      "trade_count": 19,
+      "quantity_kg": 95.0
     },
     {
       "date": "2026-12-04",
@@ -117342,8 +117486,8 @@
       "standard": "6.000kg상자",
       "kg_per_package": 6.0,
       "price_kg": 5500,
-      "trade_count": 1,
-      "quantity_kg": 6.0
+      "trade_count": 19,
+      "quantity_kg": 114.0
     },
     {
       "date": "2026-12-04",
@@ -117353,9 +117497,9 @@
       "variety": "청양",
       "standard": "7.000kg상자",
       "kg_per_package": 7.0,
-      "price_kg": 4850,
-      "trade_count": 2,
-      "quantity_kg": 14.0
+      "price_kg": 4600,
+      "trade_count": 11,
+      "quantity_kg": 77.0
     },
     {
       "date": "2026-12-04",
@@ -117365,9 +117509,9 @@
       "variety": "청양",
       "standard": "8.000kg상자",
       "kg_per_package": 8.0,
-      "price_kg": 4750,
-      "trade_count": 2,
-      "quantity_kg": 16.0
+      "price_kg": 5400,
+      "trade_count": 38,
+      "quantity_kg": 304.0
     },
     {
       "date": "2026-12-04",
@@ -117378,8 +117522,8 @@
       "standard": "9.000kg상자",
       "kg_per_package": 9.0,
       "price_kg": 5333,
-      "trade_count": 3,
-      "quantity_kg": 27.0
+      "trade_count": 39,
+      "quantity_kg": 351.0
     },
     {
       "date": "2026-12-04",
@@ -117390,8 +117534,8 @@
       "standard": "9.500kg상자",
       "kg_per_package": 9.5,
       "price_kg": 4900,
-      "trade_count": 1,
-      "quantity_kg": 9.5
+      "trade_count": 10,
+      "quantity_kg": 95.0
     },
     {
       "date": "2026-12-04",
@@ -117402,8 +117546,8 @@
       "standard": "10.000kg상자",
       "kg_per_package": 10.0,
       "price_kg": 6500,
-      "trade_count": 13,
-      "quantity_kg": 280.0
+      "trade_count": 184,
+      "quantity_kg": 4780.0
     },
     {
       "date": "2026-12-04",
@@ -117414,8 +117558,8 @@
       "standard": "4.000kg상자",
       "kg_per_package": 4.0,
       "price_kg": 7500,
-      "trade_count": 1,
-      "quantity_kg": 4.0
+      "trade_count": 10,
+      "quantity_kg": 40.0
     },
     {
       "date": "2026-12-04",
@@ -117426,8 +117570,8 @@
       "standard": "10.000kg상자",
       "kg_per_package": 10.0,
       "price_kg": 3000,
-      "trade_count": 55,
-      "quantity_kg": 3990.0
+      "trade_count": 784,
+      "quantity_kg": 53940.0
     },
     {
       "date": "2026-12-04",
@@ -117438,8 +117582,8 @@
       "standard": "11.000kg상자",
       "kg_per_package": 11.0,
       "price_kg": 1800,
-      "trade_count": 1,
-      "quantity_kg": 22.0
+      "trade_count": 10,
+      "quantity_kg": 220.0
     },
     {
       "date": "2026-12-04",
@@ -117450,8 +117594,8 @@
       "standard": "4.000kg상자",
       "kg_per_package": 4.0,
       "price_kg": 3250,
-      "trade_count": 1,
-      "quantity_kg": 88.0
+      "trade_count": 19,
+      "quantity_kg": 916.0
     },
     {
       "date": "2026-12-04",
@@ -117462,8 +117606,8 @@
       "standard": "5.000kg상자",
       "kg_per_package": 5.0,
       "price_kg": 3900,
-      "trade_count": 1,
-      "quantity_kg": 5.0
+      "trade_count": 10,
+      "quantity_kg": 50.0
     },
     {
       "date": "2026-12-04",
@@ -117473,9 +117617,9 @@
       "variety": "홍고추(일반)",
       "standard": "9.000kg상자",
       "kg_per_package": 9.0,
-      "price_kg": 1911,
-      "trade_count": 2,
-      "quantity_kg": 18.0
+      "price_kg": 2222,
+      "trade_count": 11,
+      "quantity_kg": 99.0
     },
     {
       "date": "2026-12-04",
@@ -117497,9 +117641,9 @@
       "variety": "깻잎(일반)",
       "standard": "2.000kg상자",
       "kg_per_package": 2.0,
-      "price_kg": 5250,
-      "trade_count": 53,
-      "quantity_kg": 2124.0
+      "price_kg": 4200,
+      "trade_count": 98,
+      "quantity_kg": 4374.0
     },
     {
       "date": "2026-12-04",
@@ -117809,9 +117953,9 @@
       "variety": "대파(일반)",
       "standard": "2.000kg단",
       "kg_per_package": 2.0,
-      "price_kg": 500,
-      "trade_count": 8,
-      "quantity_kg": 4868.0
+      "price_kg": 620,
+      "trade_count": 17,
+      "quantity_kg": 10268.0
     },
     {
       "date": "2026-12-04",
@@ -118001,9 +118145,9 @@
       "variety": "브로콜리(일반)",
       "standard": "8.000kg상자",
       "kg_per_package": 8.0,
-      "price_kg": 2362,
-      "trade_count": 67,
-      "quantity_kg": 5176.0
+      "price_kg": 2225,
+      "trade_count": 274,
+      "quantity_kg": 17560.0
     },
     {
       "date": "2026-12-04",
@@ -118206,8 +118350,8 @@
       "standard": "20.000kg상자",
       "kg_per_package": 20.0,
       "price_kg": 580,
-      "trade_count": 1,
-      "quantity_kg": 200.0
+      "trade_count": 10,
+      "quantity_kg": 2000.0
     },
     {
       "date": "2026-12-04",
@@ -118229,9 +118373,9 @@
       "variety": "깐쪽파",
       "standard": "1.000kg단",
       "kg_per_package": 1.0,
-      "price_kg": 2500,
-      "trade_count": 29,
-      "quantity_kg": 480.0
+      "price_kg": 3500,
+      "trade_count": 74,
+      "quantity_kg": 1200.0
     },
     {
       "date": "2026-12-04",
@@ -119886,8 +120030,8 @@
       "standard": "1.000kg상자",
       "kg_per_package": 1.0,
       "price_kg": 7300,
-      "trade_count": 4,
-      "quantity_kg": 162.0
+      "trade_count": 40,
+      "quantity_kg": 1620.0
     },
     {
       "date": "2026-12-04",
@@ -119898,8 +120042,8 @@
       "standard": "2.000kg비닐봉지",
       "kg_per_package": 2.0,
       "price_kg": 4000,
-      "trade_count": 1,
-      "quantity_kg": 2.0
+      "trade_count": 10,
+      "quantity_kg": 20.0
     },
     {
       "date": "2026-12-04",
@@ -119909,9 +120053,9 @@
       "variety": "깻잎(일반)",
       "standard": "2.000kg상자",
       "kg_per_package": 2.0,
-      "price_kg": 6750,
-      "trade_count": 159,
-      "quantity_kg": 4368.0
+      "price_kg": 6800,
+      "trade_count": 1923,
+      "quantity_kg": 53130.0
     },
     {
       "date": "2026-12-04",
@@ -119922,8 +120066,8 @@
       "standard": "2.500kg상자",
       "kg_per_package": 2.5,
       "price_kg": 2400,
-      "trade_count": 1,
-      "quantity_kg": 2.5
+      "trade_count": 10,
+      "quantity_kg": 25.0
     },
     {
       "date": "2026-12-04",
@@ -119934,8 +120078,8 @@
       "standard": "2.800kg봉지",
       "kg_per_package": 2.8,
       "price_kg": 2143,
-      "trade_count": 1,
-      "quantity_kg": 2.8
+      "trade_count": 10,
+      "quantity_kg": 28.0
     },
     {
       "date": "2026-12-04",
@@ -119946,8 +120090,8 @@
       "standard": "3.000kg봉지",
       "kg_per_package": 3.0,
       "price_kg": 3667,
-      "trade_count": 3,
-      "quantity_kg": 9.0
+      "trade_count": 35,
+      "quantity_kg": 105.0
     },
     {
       "date": "2026-12-04",
@@ -119958,8 +120102,8 @@
       "standard": "3.000kg상자",
       "kg_per_package": 3.0,
       "price_kg": 3792,
-      "trade_count": 2,
-      "quantity_kg": 9.0
+      "trade_count": 20,
+      "quantity_kg": 90.0
     },
     {
       "date": "2026-12-04",
@@ -119970,8 +120114,8 @@
       "standard": "3.200kg봉지",
       "kg_per_package": 3.2,
       "price_kg": 4375,
-      "trade_count": 1,
-      "quantity_kg": 3.2
+      "trade_count": 10,
+      "quantity_kg": 32.0
     },
     {
       "date": "2026-12-04",
@@ -119982,8 +120126,8 @@
       "standard": "3.500kg봉지",
       "kg_per_package": 3.5,
       "price_kg": 3143,
-      "trade_count": 1,
-      "quantity_kg": 3.5
+      "trade_count": 15,
+      "quantity_kg": 52.5
     },
     {
       "date": "2026-12-04",
@@ -119994,8 +120138,8 @@
       "standard": "3.500kg비닐봉지",
       "kg_per_package": 3.5,
       "price_kg": 2571,
-      "trade_count": 1,
-      "quantity_kg": 3.5
+      "trade_count": 10,
+      "quantity_kg": 35.0
     },
     {
       "date": "2026-12-04",
@@ -120006,8 +120150,8 @@
       "standard": "4.000kg봉지",
       "kg_per_package": 4.0,
       "price_kg": 4250,
-      "trade_count": 40,
-      "quantity_kg": 496.0
+      "trade_count": 520,
+      "quantity_kg": 6520.0
     },
     {
       "date": "2026-12-04",
@@ -120018,8 +120162,8 @@
       "standard": "4.000kg비닐봉지",
       "kg_per_package": 4.0,
       "price_kg": 3625,
-      "trade_count": 39,
-      "quantity_kg": 396.0
+      "trade_count": 390,
+      "quantity_kg": 3960.0
     },
     {
       "date": "2026-12-04",
@@ -120030,8 +120174,8 @@
       "standard": "4.000kg상자",
       "kg_per_package": 4.0,
       "price_kg": 4750,
-      "trade_count": 43,
-      "quantity_kg": 444.0
+      "trade_count": 430,
+      "quantity_kg": 4440.0
     },
     {
       "date": "2026-12-04",
@@ -120042,8 +120186,8 @@
       "standard": "4.500kg비닐봉지",
       "kg_per_package": 4.5,
       "price_kg": 3000,
-      "trade_count": 1,
-      "quantity_kg": 4.5
+      "trade_count": 10,
+      "quantity_kg": 45.0
     },
     {
       "date": "2026-12-04",
@@ -120054,8 +120198,8 @@
       "standard": "5.000kg봉지",
       "kg_per_package": 5.0,
       "price_kg": 3600,
-      "trade_count": 1,
-      "quantity_kg": 5.0
+      "trade_count": 10,
+      "quantity_kg": 50.0
     },
     {
       "date": "2026-12-04",
@@ -120066,8 +120210,8 @@
       "standard": "5.000kg비닐봉지",
       "kg_per_package": 5.0,
       "price_kg": 2800,
-      "trade_count": 1,
-      "quantity_kg": 5.0
+      "trade_count": 10,
+      "quantity_kg": 50.0
     },
     {
       "date": "2026-12-04",
@@ -120078,8 +120222,56 @@
       "standard": "5.000kg상자",
       "kg_per_package": 5.0,
       "price_kg": 4200,
-      "trade_count": 1,
-      "quantity_kg": 10.0
+      "trade_count": 10,
+      "quantity_kg": 100.0
+    },
+    {
+      "date": "2026-12-04",
+      "market": "220001",
+      "market_name": "대구북부",
+      "product": "깻잎",
+      "variety": "깻잎순",
+      "standard": "3.000kg비닐봉지",
+      "kg_per_package": 3.0,
+      "price_kg": 4533,
+      "trade_count": 9,
+      "quantity_kg": 27.0
+    },
+    {
+      "date": "2026-12-04",
+      "market": "220001",
+      "market_name": "대구북부",
+      "product": "깻잎",
+      "variety": "깻잎순",
+      "standard": "4.000kg비닐봉지",
+      "kg_per_package": 4.0,
+      "price_kg": 4500,
+      "trade_count": 108,
+      "quantity_kg": 1656.0
+    },
+    {
+      "date": "2026-12-04",
+      "market": "220001",
+      "market_name": "대구북부",
+      "product": "깻잎",
+      "variety": "깻잎순",
+      "standard": "4.500kg비닐봉지",
+      "kg_per_package": 4.5,
+      "price_kg": 4000,
+      "trade_count": 9,
+      "quantity_kg": 40.5
+    },
+    {
+      "date": "2026-12-04",
+      "market": "220001",
+      "market_name": "대구북부",
+      "product": "꽈리고추",
+      "variety": "꽈리고추(일반)",
+      "standard": "1.000kg개",
+      "kg_per_package": 1.0,
+      "price_kg": 5600,
+      "trade_count": 18,
+      "quantity_kg": 747.0
     },
     {
       "date": "2026-12-04",
@@ -120089,9 +120281,9 @@
       "variety": "꽈리고추(일반)",
       "standard": "1.000kg상자",
       "kg_per_package": 1.0,
-      "price_kg": 5225,
-      "trade_count": 52,
-      "quantity_kg": 2984.0
+      "price_kg": 5200,
+      "trade_count": 609,
+      "quantity_kg": 34870.0
     },
     {
       "date": "2026-12-04",
@@ -120102,8 +120294,8 @@
       "standard": "20.000kg상자",
       "kg_per_package": 20.0,
       "price_kg": 1250,
-      "trade_count": 36,
-      "quantity_kg": 17860.0
+      "trade_count": 410,
+      "quantity_kg": 162000.0
     },
     {
       "date": "2026-12-04",
@@ -120114,8 +120306,8 @@
       "standard": "10.000kg상자",
       "kg_per_package": 10.0,
       "price_kg": 700,
-      "trade_count": 3,
-      "quantity_kg": 1800.0
+      "trade_count": 30,
+      "quantity_kg": 18000.0
     },
     {
       "date": "2026-12-04",
@@ -120126,8 +120318,8 @@
       "standard": "1.000kg그물망",
       "kg_per_package": 1.0,
       "price_kg": 800,
-      "trade_count": 16,
-      "quantity_kg": 5895.0
+      "trade_count": 215,
+      "quantity_kg": 79075.0
     },
     {
       "date": "2026-12-04",
@@ -120138,8 +120330,8 @@
       "standard": "1.000kg단",
       "kg_per_package": 1.0,
       "price_kg": 1500,
-      "trade_count": 7,
-      "quantity_kg": 2345.0
+      "trade_count": 88,
+      "quantity_kg": 30650.0
     },
     {
       "date": "2026-12-04",
@@ -120150,8 +120342,8 @@
       "standard": "1.000kg상자",
       "kg_per_package": 1.0,
       "price_kg": 900,
-      "trade_count": 6,
-      "quantity_kg": 2250.0
+      "trade_count": 60,
+      "quantity_kg": 22500.0
     },
     {
       "date": "2026-12-04",
@@ -120162,8 +120354,20 @@
       "standard": "10.000kg상자",
       "kg_per_package": 10.0,
       "price_kg": 1250,
-      "trade_count": 1,
-      "quantity_kg": 50.0
+      "trade_count": 10,
+      "quantity_kg": 500.0
+    },
+    {
+      "date": "2026-12-04",
+      "market": "220001",
+      "market_name": "대구북부",
+      "product": "대파",
+      "variety": "대파(일반)",
+      "standard": "3.000kg비닐봉지",
+      "kg_per_package": 3.0,
+      "price_kg": 500,
+      "trade_count": 9,
+      "quantity_kg": 189.0
     },
     {
       "date": "2026-12-04",
@@ -120173,9 +120377,9 @@
       "variety": "미나리(일반)",
       "standard": "0.200kg단",
       "kg_per_package": 0.2,
-      "price_kg": 9375,
-      "trade_count": 8,
-      "quantity_kg": 316.0
+      "price_kg": 8500,
+      "trade_count": 134,
+      "quantity_kg": 5032.0
     },
     {
       "date": "2026-12-04",
@@ -120186,8 +120390,8 @@
       "standard": "0.200kg상자",
       "kg_per_package": 0.2,
       "price_kg": 9000,
-      "trade_count": 19,
-      "quantity_kg": 628.0
+      "trade_count": 241,
+      "quantity_kg": 7866.0
     },
     {
       "date": "2026-12-04",
@@ -120198,8 +120402,8 @@
       "standard": "0.500kg단",
       "kg_per_package": 0.5,
       "price_kg": 12200,
-      "trade_count": 3,
-      "quantity_kg": 112.5
+      "trade_count": 30,
+      "quantity_kg": 1125.0
     },
     {
       "date": "2026-12-04",
@@ -120209,9 +120413,9 @@
       "variety": "미나리(일반)",
       "standard": "0.500kg상자",
       "kg_per_package": 0.5,
-      "price_kg": 12100,
-      "trade_count": 10,
-      "quantity_kg": 405.0
+      "price_kg": 12400,
+      "trade_count": 120,
+      "quantity_kg": 4525.0
     },
     {
       "date": "2026-12-04",
@@ -120233,9 +120437,9 @@
       "variety": "부추(일반)",
       "standard": "0.600kg단",
       "kg_per_package": 0.6,
-      "price_kg": 6833,
-      "trade_count": 25,
-      "quantity_kg": 2773.8
+      "price_kg": 7033,
+      "trade_count": 340,
+      "quantity_kg": 41157.0
     },
     {
       "date": "2026-12-04",
@@ -120246,8 +120450,8 @@
       "standard": "0.600kg상자",
       "kg_per_package": 0.6,
       "price_kg": 6150,
-      "trade_count": 12,
-      "quantity_kg": 1219.2
+      "trade_count": 160,
+      "quantity_kg": 16782.0
     },
     {
       "date": "2026-12-04",
@@ -120270,8 +120474,8 @@
       "standard": "0.700kg상자",
       "kg_per_package": 0.7,
       "price_kg": 6357,
-      "trade_count": 51,
-      "quantity_kg": 9851.1
+      "trade_count": 525,
+      "quantity_kg": 103271.0
     },
     {
       "date": "2026-12-04",
@@ -120282,8 +120486,8 @@
       "standard": "4.000kg상자",
       "kg_per_package": 4.0,
       "price_kg": 1875,
-      "trade_count": 2,
-      "quantity_kg": 72.0
+      "trade_count": 20,
+      "quantity_kg": 720.0
     },
     {
       "date": "2026-12-04",
@@ -120294,8 +120498,8 @@
       "standard": "8.000kg상자",
       "kg_per_package": 8.0,
       "price_kg": 1000,
-      "trade_count": 85,
-      "quantity_kg": 32064.0
+      "trade_count": 995,
+      "quantity_kg": 376640.0
     },
     {
       "date": "2026-12-04",
@@ -120305,9 +120509,9 @@
       "variety": "브로콜리(일반)",
       "standard": "8.000kg상자",
       "kg_per_package": 8.0,
-      "price_kg": 1750,
-      "trade_count": 142,
-      "quantity_kg": 10984.0
+      "price_kg": 1688,
+      "trade_count": 2130,
+      "quantity_kg": 147272.0
     },
     {
       "date": "2026-12-04",
@@ -120330,8 +120534,8 @@
       "standard": "8.000kg그물망",
       "kg_per_package": 8.0,
       "price_kg": 500,
-      "trade_count": 46,
-      "quantity_kg": 24512.0
+      "trade_count": 454,
+      "quantity_kg": 206496.0
     },
     {
       "date": "2026-12-04",
@@ -120342,8 +120546,8 @@
       "standard": "15.000kg상자",
       "kg_per_package": 15.0,
       "price_kg": 667,
-      "trade_count": 33,
-      "quantity_kg": 1710.0
+      "trade_count": 395,
+      "quantity_kg": 20625.0
     },
     {
       "date": "2026-12-04",
@@ -120353,9 +120557,9 @@
       "variety": "칼리플라워(일반)",
       "standard": "8.000kg상자",
       "kg_per_package": 8.0,
-      "price_kg": 1750,
-      "trade_count": 21,
-      "quantity_kg": 544.0
+      "price_kg": 1688,
+      "trade_count": 252,
+      "quantity_kg": 5968.0
     },
     {
       "date": "2026-12-04",
@@ -120366,8 +120570,8 @@
       "standard": "10.000kg상자",
       "kg_per_package": 10.0,
       "price_kg": 650,
-      "trade_count": 2,
-      "quantity_kg": 570.0
+      "trade_count": 20,
+      "quantity_kg": 5700.0
     },
     {
       "date": "2026-12-04",
@@ -120377,9 +120581,9 @@
       "variety": "콜라비(일반)",
       "standard": "15.000kg상자",
       "kg_per_package": 15.0,
-      "price_kg": 800,
-      "trade_count": 28,
-      "quantity_kg": 2595.0
+      "price_kg": 667,
+      "trade_count": 505,
+      "quantity_kg": 38370.0
     },
     {
       "date": "2026-12-04",
@@ -120389,9 +120593,9 @@
       "variety": "양파(일반)",
       "standard": "19.500kg그물망",
       "kg_per_package": 19.5,
-      "price_kg": 1215,
-      "trade_count": 26,
-      "quantity_kg": 37186.5
+      "price_kg": 1221,
+      "trade_count": 315,
+      "quantity_kg": 454057.5
     },
     {
       "date": "2026-12-04",
@@ -120401,9 +120605,9 @@
       "variety": "양파(일반)",
       "standard": "20.000kg그물망",
       "kg_per_package": 20.0,
-      "price_kg": 1000,
-      "trade_count": 1,
-      "quantity_kg": 800.0
+      "price_kg": 500,
+      "trade_count": 145,
+      "quantity_kg": 80540.0
     },
     {
       "date": "2026-12-04",
@@ -120414,8 +120618,8 @@
       "standard": "19.500kg그물망",
       "kg_per_package": 19.5,
       "price_kg": 595,
-      "trade_count": 3,
-      "quantity_kg": 1345.5
+      "trade_count": 45,
+      "quantity_kg": 20182.5
     },
     {
       "date": "2026-12-04",
@@ -120426,8 +120630,8 @@
       "standard": "1.000kg상자",
       "kg_per_package": 1.0,
       "price_kg": 28500,
-      "trade_count": 4,
-      "quantity_kg": 23.0
+      "trade_count": 40,
+      "quantity_kg": 230.0
     },
     {
       "date": "2026-12-04",
@@ -120437,9 +120641,21 @@
       "variety": "가시오이",
       "standard": "10.000kg상자",
       "kg_per_package": 10.0,
-      "price_kg": 3250,
-      "trade_count": 265,
-      "quantity_kg": 23840.0
+      "price_kg": 3200,
+      "trade_count": 2826,
+      "quantity_kg": 253830.0
+    },
+    {
+      "date": "2026-12-04",
+      "market": "220001",
+      "market_name": "대구북부",
+      "product": "오이",
+      "variety": "미니오이",
+      "standard": "0.500kg.",
+      "kg_per_package": 0.5,
+      "price_kg": 2600,
+      "trade_count": 9,
+      "quantity_kg": 540.0
     },
     {
       "date": "2026-12-04",
@@ -120450,8 +120666,8 @@
       "standard": "0.500kg상자",
       "kg_per_package": 0.5,
       "price_kg": 5600,
-      "trade_count": 7,
-      "quantity_kg": 470.0
+      "trade_count": 70,
+      "quantity_kg": 4700.0
     },
     {
       "date": "2026-12-04",
@@ -120461,9 +120677,21 @@
       "variety": "백다다기",
       "standard": "10.000kg상자",
       "kg_per_package": 10.0,
-      "price_kg": 3500,
-      "trade_count": 180,
-      "quantity_kg": 14010.0
+      "price_kg": 3550,
+      "trade_count": 1880,
+      "quantity_kg": 145760.0
+    },
+    {
+      "date": "2026-12-04",
+      "market": "220001",
+      "market_name": "대구북부",
+      "product": "오이고추",
+      "variety": "오이고추",
+      "standard": "1.000kg개",
+      "kg_per_package": 1.0,
+      "price_kg": 2350,
+      "trade_count": 18,
+      "quantity_kg": 990.0
     },
     {
       "date": "2026-12-04",
@@ -120474,8 +120702,8 @@
       "standard": "1.000kg상자",
       "kg_per_package": 1.0,
       "price_kg": 2000,
-      "trade_count": 46,
-      "quantity_kg": 3985.0
+      "trade_count": 515,
+      "quantity_kg": 44170.0
     },
     {
       "date": "2026-12-04",
@@ -120486,8 +120714,8 @@
       "standard": "16.000kg상자",
       "kg_per_package": 16.0,
       "price_kg": 375,
-      "trade_count": 1,
-      "quantity_kg": 128.0
+      "trade_count": 10,
+      "quantity_kg": 1280.0
     },
     {
       "date": "2026-12-04",
@@ -120498,8 +120726,8 @@
       "standard": "8.000kg상자",
       "kg_per_package": 8.0,
       "price_kg": 500,
-      "trade_count": 12,
-      "quantity_kg": 2816.0
+      "trade_count": 153,
+      "quantity_kg": 35680.0
     },
     {
       "date": "2026-12-04",
@@ -120509,9 +120737,9 @@
       "variety": "깐쪽파",
       "standard": "1.000kg단",
       "kg_per_package": 1.0,
-      "price_kg": 4600,
-      "trade_count": 45,
-      "quantity_kg": 1115.0
+      "price_kg": 3300,
+      "trade_count": 657,
+      "quantity_kg": 14750.0
     },
     {
       "date": "2026-12-04",
@@ -120522,8 +120750,8 @@
       "standard": "1.000kg봉지",
       "kg_per_package": 1.0,
       "price_kg": 4500,
-      "trade_count": 1,
-      "quantity_kg": 20.0
+      "trade_count": 15,
+      "quantity_kg": 300.0
     },
     {
       "date": "2026-12-04",
@@ -120533,9 +120761,9 @@
       "variety": "깐쪽파",
       "standard": "1.000kg상자",
       "kg_per_package": 1.0,
-      "price_kg": 4850,
-      "trade_count": 38,
-      "quantity_kg": 1096.0
+      "price_kg": 5200,
+      "trade_count": 425,
+      "quantity_kg": 12835.0
     },
     {
       "date": "2026-12-04",
@@ -120546,8 +120774,8 @@
       "standard": "10.000kg상자",
       "kg_per_package": 10.0,
       "price_kg": 3400,
-      "trade_count": 33,
-      "quantity_kg": 550.0
+      "trade_count": 465,
+      "quantity_kg": 7800.0
     },
     {
       "date": "2026-12-04",
@@ -120558,8 +120786,8 @@
       "standard": "1.000kg단",
       "kg_per_package": 1.0,
       "price_kg": 2950,
-      "trade_count": 1,
-      "quantity_kg": 29.0
+      "trade_count": 10,
+      "quantity_kg": 290.0
     },
     {
       "date": "2026-12-04",
@@ -120570,8 +120798,8 @@
       "standard": "1.000kg상자",
       "kg_per_package": 1.0,
       "price_kg": 5500,
-      "trade_count": 1,
-      "quantity_kg": 50.0
+      "trade_count": 10,
+      "quantity_kg": 500.0
     },
     {
       "date": "2026-12-04",
@@ -120582,8 +120810,8 @@
       "standard": "4.000kg상자",
       "kg_per_package": 4.0,
       "price_kg": 4375,
-      "trade_count": 42,
-      "quantity_kg": 8552.0
+      "trade_count": 523,
+      "quantity_kg": 104228.0
     },
     {
       "date": "2026-12-04",
@@ -120593,9 +120821,9 @@
       "variety": "청양",
       "standard": "1.000kg상자",
       "kg_per_package": 1.0,
-      "price_kg": 5150,
-      "trade_count": 162,
-      "quantity_kg": 17269.0
+      "price_kg": 5080,
+      "trade_count": 2042,
+      "quantity_kg": 214105.0
     },
     {
       "date": "2026-12-04",
@@ -120606,8 +120834,8 @@
       "standard": "1.000kg상자",
       "kg_per_package": 1.0,
       "price_kg": 4950,
-      "trade_count": 2,
-      "quantity_kg": 80.0
+      "trade_count": 20,
+      "quantity_kg": 800.0
     },
     {
       "date": "2026-12-04",
@@ -120617,9 +120845,2517 @@
       "variety": "홍고추(일반)",
       "standard": "1.000kg상자",
       "kg_per_package": 1.0,
-      "price_kg": 4450,
-      "trade_count": 44,
-      "quantity_kg": 2065.0
+      "price_kg": 4500,
+      "trade_count": 490,
+      "quantity_kg": 23000.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "110001",
+      "market_name": "서울가락",
+      "product": "꽈리고추",
+      "variety": "꽈리고추(일반)",
+      "standard": "2.000kg상자",
+      "kg_per_package": 2.0,
+      "price_kg": 3500,
+      "trade_count": 1,
+      "quantity_kg": 2.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "110001",
+      "market_name": "서울가락",
+      "product": "꽈리고추",
+      "variety": "꽈리고추(일반)",
+      "standard": "3.400kg상자",
+      "kg_per_package": 3.4,
+      "price_kg": 5000,
+      "trade_count": 1,
+      "quantity_kg": 3.4
+    },
+    {
+      "date": "2026-12-05",
+      "market": "110001",
+      "market_name": "서울가락",
+      "product": "배",
+      "variety": "기타",
+      "standard": "4.000kg파렛트",
+      "kg_per_package": 4.0,
+      "price_kg": 2000,
+      "trade_count": 1,
+      "quantity_kg": 5760.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "110001",
+      "market_name": "서울가락",
+      "product": "배",
+      "variety": "신고",
+      "standard": "15.000kg상자",
+      "kg_per_package": 15.0,
+      "price_kg": 2067,
+      "trade_count": 11,
+      "quantity_kg": 3840.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "110001",
+      "market_name": "서울가락",
+      "product": "배",
+      "variety": "신고",
+      "standard": "15.000kg파렛트",
+      "kg_per_package": 15.0,
+      "price_kg": 2467,
+      "trade_count": 5,
+      "quantity_kg": 4770.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "110001",
+      "market_name": "서울가락",
+      "product": "배",
+      "variety": "신고",
+      "standard": "5.000kg파렛트",
+      "kg_per_package": 5.0,
+      "price_kg": 2800,
+      "trade_count": 2,
+      "quantity_kg": 1040.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "110001",
+      "market_name": "서울가락",
+      "product": "오이고추",
+      "variety": "오이고추",
+      "standard": "12.000kg상자",
+      "kg_per_package": 12.0,
+      "price_kg": 1200,
+      "trade_count": 1,
+      "quantity_kg": 12.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "110001",
+      "market_name": "서울가락",
+      "product": "오이고추",
+      "variety": "오이고추",
+      "standard": "4.000kg상자",
+      "kg_per_package": 4.0,
+      "price_kg": 1300,
+      "trade_count": 2,
+      "quantity_kg": 8.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "110001",
+      "market_name": "서울가락",
+      "product": "오이고추",
+      "variety": "오이고추",
+      "standard": "6.000kg상자",
+      "kg_per_package": 6.0,
+      "price_kg": 2600,
+      "trade_count": 3,
+      "quantity_kg": 18.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "110001",
+      "market_name": "서울가락",
+      "product": "오이고추",
+      "variety": "오이고추",
+      "standard": "9.000kg상자",
+      "kg_per_package": 9.0,
+      "price_kg": 3000,
+      "trade_count": 1,
+      "quantity_kg": 9.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "110001",
+      "market_name": "서울가락",
+      "product": "청경채",
+      "variety": "청경채(일반)",
+      "standard": "4.000kg상자",
+      "kg_per_package": 4.0,
+      "price_kg": 5250,
+      "trade_count": 1,
+      "quantity_kg": 444.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "110001",
+      "market_name": "서울가락",
+      "product": "청양고추",
+      "variety": "청양",
+      "standard": "11.000kg상자",
+      "kg_per_package": 11.0,
+      "price_kg": 4850,
+      "trade_count": 2,
+      "quantity_kg": 66.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "110001",
+      "market_name": "서울가락",
+      "product": "청양고추",
+      "variety": "청양",
+      "standard": "4.000kg상자",
+      "kg_per_package": 4.0,
+      "price_kg": 5400,
+      "trade_count": 1,
+      "quantity_kg": 4.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "110001",
+      "market_name": "서울가락",
+      "product": "청양고추",
+      "variety": "청양",
+      "standard": "5.000kg상자",
+      "kg_per_package": 5.0,
+      "price_kg": 5300,
+      "trade_count": 1,
+      "quantity_kg": 5.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "110001",
+      "market_name": "서울가락",
+      "product": "청양고추",
+      "variety": "청양",
+      "standard": "6.000kg상자",
+      "kg_per_package": 6.0,
+      "price_kg": 5400,
+      "trade_count": 1,
+      "quantity_kg": 6.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "110001",
+      "market_name": "서울가락",
+      "product": "홍고추",
+      "variety": "홍고추(일반)",
+      "standard": "13.000kg상자",
+      "kg_per_package": 13.0,
+      "price_kg": 3000,
+      "trade_count": 1,
+      "quantity_kg": 13.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "110001",
+      "market_name": "서울가락",
+      "product": "홍고추",
+      "variety": "홍고추(일반)",
+      "standard": "8.000kg상자",
+      "kg_per_package": 8.0,
+      "price_kg": 3200,
+      "trade_count": 1,
+      "quantity_kg": 8.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "깻잎",
+      "variety": "깻잎(일반)",
+      "standard": "1.000kg상자",
+      "kg_per_package": 1.0,
+      "price_kg": 5500,
+      "trade_count": 13,
+      "quantity_kg": 228.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "깻잎",
+      "variety": "깻잎(일반)",
+      "standard": "2.000kg비닐봉지",
+      "kg_per_package": 2.0,
+      "price_kg": 1000,
+      "trade_count": 1,
+      "quantity_kg": 2.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "깻잎",
+      "variety": "깻잎(일반)",
+      "standard": "2.000kg상자",
+      "kg_per_package": 2.0,
+      "price_kg": 5800,
+      "trade_count": 49,
+      "quantity_kg": 1848.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "깻잎",
+      "variety": "깻잎(일반)",
+      "standard": "4.000kg비닐봉지",
+      "kg_per_package": 4.0,
+      "price_kg": 1800,
+      "trade_count": 1,
+      "quantity_kg": 4.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "깻잎",
+      "variety": "깻잎(일반)",
+      "standard": "4.000kg상자",
+      "kg_per_package": 4.0,
+      "price_kg": 3000,
+      "trade_count": 6,
+      "quantity_kg": 1040.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "깻잎",
+      "variety": "깻잎순",
+      "standard": "3.000kg봉지",
+      "kg_per_package": 3.0,
+      "price_kg": 3700,
+      "trade_count": 1,
+      "quantity_kg": 3.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "깻잎",
+      "variety": "깻잎순",
+      "standard": "3.500kg비닐봉지",
+      "kg_per_package": 3.5,
+      "price_kg": 2857,
+      "trade_count": 3,
+      "quantity_kg": 10.5
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "깻잎",
+      "variety": "깻잎순",
+      "standard": "3.800kg비닐봉지",
+      "kg_per_package": 3.8,
+      "price_kg": 3158,
+      "trade_count": 1,
+      "quantity_kg": 3.8
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "깻잎",
+      "variety": "깻잎순",
+      "standard": "4.000kg봉지",
+      "kg_per_package": 4.0,
+      "price_kg": 3700,
+      "trade_count": 15,
+      "quantity_kg": 280.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "깻잎",
+      "variety": "깻잎순",
+      "standard": "4.000kg비닐봉지",
+      "kg_per_package": 4.0,
+      "price_kg": 4562,
+      "trade_count": 22,
+      "quantity_kg": 332.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "깻잎",
+      "variety": "깻잎순",
+      "standard": "5.000kg비닐봉지",
+      "kg_per_package": 5.0,
+      "price_kg": 4400,
+      "trade_count": 1,
+      "quantity_kg": 10.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "깻잎",
+      "variety": "깻잎순",
+      "standard": "6.300kg비닐봉지",
+      "kg_per_package": 6.3,
+      "price_kg": 4603,
+      "trade_count": 1,
+      "quantity_kg": 6.3
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "꽈리고추",
+      "variety": "꽈리고추(일반)",
+      "standard": "3.600kg상자",
+      "kg_per_package": 3.6,
+      "price_kg": 2861,
+      "trade_count": 1,
+      "quantity_kg": 3.6
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "꽈리고추",
+      "variety": "꽈리고추(일반)",
+      "standard": "4.000kg상자",
+      "kg_per_package": 4.0,
+      "price_kg": 5075,
+      "trade_count": 11,
+      "quantity_kg": 700.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "꽈리고추",
+      "variety": "꽈리고추(일반)",
+      "standard": "4.600kg상자",
+      "kg_per_package": 4.6,
+      "price_kg": 4087,
+      "trade_count": 21,
+      "quantity_kg": 2088.4
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "당근",
+      "variety": "당근(수입)",
+      "standard": "10.000kg상자",
+      "kg_per_package": 10.0,
+      "price_kg": 500,
+      "trade_count": 2,
+      "quantity_kg": 560.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "당근",
+      "variety": "당근(수입)",
+      "standard": "10.000kg파렛트",
+      "kg_per_package": 10.0,
+      "price_kg": 620,
+      "trade_count": 5,
+      "quantity_kg": 3200.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "당근",
+      "variety": "당근(일반)",
+      "standard": "20.000kg상자",
+      "kg_per_package": 20.0,
+      "price_kg": 1650,
+      "trade_count": 8,
+      "quantity_kg": 5040.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "대파",
+      "variety": "대파(수입)",
+      "standard": "10.000kg상자",
+      "kg_per_package": 10.0,
+      "price_kg": 1275,
+      "trade_count": 2,
+      "quantity_kg": 250.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "대파",
+      "variety": "대파(수입)",
+      "standard": "20.000kg상자",
+      "kg_per_package": 20.0,
+      "price_kg": 1150,
+      "trade_count": 1,
+      "quantity_kg": 320.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "대파",
+      "variety": "대파(일반)",
+      "standard": "0.750kg단",
+      "kg_per_package": 0.75,
+      "price_kg": 1467,
+      "trade_count": 3,
+      "quantity_kg": 792.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "대파",
+      "variety": "대파(일반)",
+      "standard": "0.800kg단",
+      "kg_per_package": 0.8,
+      "price_kg": 1712,
+      "trade_count": 9,
+      "quantity_kg": 1643.2
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "대파",
+      "variety": "대파(일반)",
+      "standard": "0.850kg단",
+      "kg_per_package": 0.85,
+      "price_kg": 2000,
+      "trade_count": 10,
+      "quantity_kg": 2268.7
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "대파",
+      "variety": "대파(일반)",
+      "standard": "0.900kg단",
+      "kg_per_package": 0.9,
+      "price_kg": 1911,
+      "trade_count": 17,
+      "quantity_kg": 3508.2
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "대파",
+      "variety": "대파(일반)",
+      "standard": "0.950kg단",
+      "kg_per_package": 0.95,
+      "price_kg": 1600,
+      "trade_count": 3,
+      "quantity_kg": 777.1
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "대파",
+      "variety": "대파(일반)",
+      "standard": "1.000kg단",
+      "kg_per_package": 1.0,
+      "price_kg": 1600,
+      "trade_count": 26,
+      "quantity_kg": 9473.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "대파",
+      "variety": "대파(일반)",
+      "standard": "1.000kg파렛트",
+      "kg_per_package": 1.0,
+      "price_kg": 1780,
+      "trade_count": 13,
+      "quantity_kg": 3864.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "대파",
+      "variety": "대파(일반)",
+      "standard": "10.000kg상자",
+      "kg_per_package": 10.0,
+      "price_kg": 1500,
+      "trade_count": 1,
+      "quantity_kg": 480.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "대파",
+      "variety": "대파(일반)",
+      "standard": "2.000kg단",
+      "kg_per_package": 2.0,
+      "price_kg": 600,
+      "trade_count": 3,
+      "quantity_kg": 1920.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "대파",
+      "variety": "대파(일반)",
+      "standard": "5.000kg비닐봉지",
+      "kg_per_package": 5.0,
+      "price_kg": 1000,
+      "trade_count": 1,
+      "quantity_kg": 25.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "미나리",
+      "variety": "미나리(일반)",
+      "standard": "0.200kg단",
+      "kg_per_package": 0.2,
+      "price_kg": 12450,
+      "trade_count": 8,
+      "quantity_kg": 155.2
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "미나리",
+      "variety": "미나리(일반)",
+      "standard": "0.200kg비닐봉지",
+      "kg_per_package": 0.2,
+      "price_kg": 8400,
+      "trade_count": 8,
+      "quantity_kg": 159.2
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "미나리",
+      "variety": "미나리(일반)",
+      "standard": "0.400kg단",
+      "kg_per_package": 0.4,
+      "price_kg": 4750,
+      "trade_count": 7,
+      "quantity_kg": 498.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "미나리",
+      "variety": "미나리(일반)",
+      "standard": "1.000kg단",
+      "kg_per_package": 1.0,
+      "price_kg": 1800,
+      "trade_count": 27,
+      "quantity_kg": 810.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "미나리",
+      "variety": "미나리(일반)",
+      "standard": "2.000kg단",
+      "kg_per_package": 2.0,
+      "price_kg": 1250,
+      "trade_count": 2,
+      "quantity_kg": 660.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "미나리",
+      "variety": "미나리(일반)",
+      "standard": "40.000kg단",
+      "kg_per_package": 40.0,
+      "price_kg": 912,
+      "trade_count": 2,
+      "quantity_kg": 1200.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "배",
+      "variety": "신고",
+      "standard": "15.000kg상자",
+      "kg_per_package": 15.0,
+      "price_kg": 1707,
+      "trade_count": 23,
+      "quantity_kg": 3810.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "부추",
+      "variety": "부추(일반)",
+      "standard": "0.500kg단",
+      "kg_per_package": 0.5,
+      "price_kg": 6730,
+      "trade_count": 32,
+      "quantity_kg": 2544.5
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "부추",
+      "variety": "부추(일반)",
+      "standard": "1.000kg단",
+      "kg_per_package": 1.0,
+      "price_kg": 3600,
+      "trade_count": 5,
+      "quantity_kg": 1410.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "부추",
+      "variety": "부추(일반)",
+      "standard": "2.000kg단",
+      "kg_per_package": 2.0,
+      "price_kg": 2000,
+      "trade_count": 4,
+      "quantity_kg": 1620.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "부추",
+      "variety": "부추(일반)",
+      "standard": "5.000kg상자",
+      "kg_per_package": 5.0,
+      "price_kg": 2200,
+      "trade_count": 1,
+      "quantity_kg": 225.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "양배추",
+      "variety": "브로코리(수입)",
+      "standard": "8.000kg상자",
+      "kg_per_package": 8.0,
+      "price_kg": 1875,
+      "trade_count": 1,
+      "quantity_kg": 192.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "양배추",
+      "variety": "브로콜리(일반)",
+      "standard": "8.000kg상자",
+      "kg_per_package": 8.0,
+      "price_kg": 2200,
+      "trade_count": 38,
+      "quantity_kg": 2280.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "양배추",
+      "variety": "브로콜리(일반)",
+      "standard": "8.000kg파렛트",
+      "kg_per_package": 8.0,
+      "price_kg": 2812,
+      "trade_count": 2,
+      "quantity_kg": 320.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "양배추",
+      "variety": "양배추(일반)",
+      "standard": "10.000kg상자",
+      "kg_per_package": 10.0,
+      "price_kg": 500,
+      "trade_count": 1,
+      "quantity_kg": 1000.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "양배추",
+      "variety": "양배추(일반)",
+      "standard": "10.000kg파렛트",
+      "kg_per_package": 10.0,
+      "price_kg": 260,
+      "trade_count": 3,
+      "quantity_kg": 2200.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "양배추",
+      "variety": "양배추(일반)",
+      "standard": "8.000kg파렛트",
+      "kg_per_package": 8.0,
+      "price_kg": 650,
+      "trade_count": 1,
+      "quantity_kg": 240.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "양배추",
+      "variety": "칼리플라워(일반)",
+      "standard": "8.000kg상자",
+      "kg_per_package": 8.0,
+      "price_kg": 1825,
+      "trade_count": 11,
+      "quantity_kg": 208.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "양파",
+      "variety": "만생양파",
+      "standard": "10.000kg상자",
+      "kg_per_package": 10.0,
+      "price_kg": 1550,
+      "trade_count": 1,
+      "quantity_kg": 200.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "양파",
+      "variety": "양파(일반)",
+      "standard": "20.000kg파렛트",
+      "kg_per_package": 20.0,
+      "price_kg": 1275,
+      "trade_count": 6,
+      "quantity_kg": 6000.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "오이",
+      "variety": "가시오이",
+      "standard": "10.000kg상자",
+      "kg_per_package": 10.0,
+      "price_kg": 2960,
+      "trade_count": 111,
+      "quantity_kg": 9700.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "오이",
+      "variety": "가시오이",
+      "standard": "10.000kg파렛트",
+      "kg_per_package": 10.0,
+      "price_kg": 3390,
+      "trade_count": 3,
+      "quantity_kg": 770.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "오이",
+      "variety": "백다다기",
+      "standard": "10.000kg상자",
+      "kg_per_package": 10.0,
+      "price_kg": 3120,
+      "trade_count": 25,
+      "quantity_kg": 2370.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "오이",
+      "variety": "취청",
+      "standard": "0.500kg비닐봉지",
+      "kg_per_package": 0.5,
+      "price_kg": 3800,
+      "trade_count": 2,
+      "quantity_kg": 160.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "오이",
+      "variety": "취청",
+      "standard": "10.000kg상자",
+      "kg_per_package": 10.0,
+      "price_kg": 1430,
+      "trade_count": 1,
+      "quantity_kg": 500.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "오이고추",
+      "variety": "오이고추",
+      "standard": "10.000kg상자",
+      "kg_per_package": 10.0,
+      "price_kg": 1890,
+      "trade_count": 3,
+      "quantity_kg": 300.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "오이고추",
+      "variety": "오이고추",
+      "standard": "11.200kg상자",
+      "kg_per_package": 11.2,
+      "price_kg": 2009,
+      "trade_count": 15,
+      "quantity_kg": 1892.8
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "오이고추",
+      "variety": "오이고추",
+      "standard": "9.500kg상자",
+      "kg_per_package": 9.5,
+      "price_kg": 1968,
+      "trade_count": 1,
+      "quantity_kg": 9.5
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "적양배추",
+      "variety": "적채(일반)",
+      "standard": "8.000kg상자",
+      "kg_per_package": 8.0,
+      "price_kg": 625,
+      "trade_count": 7,
+      "quantity_kg": 560.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "쪽파",
+      "variety": "깐쪽파",
+      "standard": "1.000kg단",
+      "kg_per_package": 1.0,
+      "price_kg": 3600,
+      "trade_count": 35,
+      "quantity_kg": 511.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "쪽파",
+      "variety": "깐쪽파",
+      "standard": "10.000kg상자",
+      "kg_per_package": 10.0,
+      "price_kg": 4000,
+      "trade_count": 2,
+      "quantity_kg": 150.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "쪽파",
+      "variety": "쪽파(일반)",
+      "standard": "1.000kg단",
+      "kg_per_package": 1.0,
+      "price_kg": 2650,
+      "trade_count": 35,
+      "quantity_kg": 3786.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "쪽파",
+      "variety": "쪽파(일반)",
+      "standard": "1.400kg단",
+      "kg_per_package": 1.4,
+      "price_kg": 2500,
+      "trade_count": 13,
+      "quantity_kg": 1793.4
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "쪽파",
+      "variety": "쪽파(일반)",
+      "standard": "2.000kg단",
+      "kg_per_package": 2.0,
+      "price_kg": 1825,
+      "trade_count": 12,
+      "quantity_kg": 5960.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "쪽파",
+      "variety": "쪽파(일반)",
+      "standard": "2.100kg단",
+      "kg_per_package": 2.1,
+      "price_kg": 1557,
+      "trade_count": 6,
+      "quantity_kg": 1260.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "청경채",
+      "variety": "청경채(일반)",
+      "standard": "2.000kg상자",
+      "kg_per_package": 2.0,
+      "price_kg": 4500,
+      "trade_count": 2,
+      "quantity_kg": 80.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "청경채",
+      "variety": "청경채(일반)",
+      "standard": "4.000kg상자",
+      "kg_per_package": 4.0,
+      "price_kg": 5000,
+      "trade_count": 2,
+      "quantity_kg": 120.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "청경채",
+      "variety": "청경채(일반)",
+      "standard": "5.000kg상자",
+      "kg_per_package": 5.0,
+      "price_kg": 1600,
+      "trade_count": 1,
+      "quantity_kg": 50.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "청양고추",
+      "variety": "청양",
+      "standard": "10.000kg상자",
+      "kg_per_package": 10.0,
+      "price_kg": 5200,
+      "trade_count": 41,
+      "quantity_kg": 2740.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "청양고추",
+      "variety": "청양",
+      "standard": "10.300kg상자",
+      "kg_per_package": 10.3,
+      "price_kg": 3689,
+      "trade_count": 1,
+      "quantity_kg": 10.3
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "청양고추",
+      "variety": "청양",
+      "standard": "11.000kg상자",
+      "kg_per_package": 11.0,
+      "price_kg": 4859,
+      "trade_count": 2,
+      "quantity_kg": 33.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "청양고추",
+      "variety": "청양",
+      "standard": "11.200kg상자",
+      "kg_per_package": 11.2,
+      "price_kg": 4357,
+      "trade_count": 77,
+      "quantity_kg": 6372.8
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "청양고추",
+      "variety": "청양",
+      "standard": "11.800kg상자",
+      "kg_per_package": 11.8,
+      "price_kg": 3983,
+      "trade_count": 1,
+      "quantity_kg": 11.8
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "청양고추",
+      "variety": "청양",
+      "standard": "11.900kg상자",
+      "kg_per_package": 11.9,
+      "price_kg": 3218,
+      "trade_count": 1,
+      "quantity_kg": 11.9
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "청양고추",
+      "variety": "청양",
+      "standard": "12.000kg상자",
+      "kg_per_package": 12.0,
+      "price_kg": 4000,
+      "trade_count": 1,
+      "quantity_kg": 12.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "청양고추",
+      "variety": "청양",
+      "standard": "3.500kg상자",
+      "kg_per_package": 3.5,
+      "price_kg": 2286,
+      "trade_count": 1,
+      "quantity_kg": 3.5
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "청양고추",
+      "variety": "청양",
+      "standard": "5.400kg상자",
+      "kg_per_package": 5.4,
+      "price_kg": 4722,
+      "trade_count": 1,
+      "quantity_kg": 5.4
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "청양고추",
+      "variety": "청양",
+      "standard": "6.600kg상자",
+      "kg_per_package": 6.6,
+      "price_kg": 4848,
+      "trade_count": 1,
+      "quantity_kg": 6.6
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "청양고추",
+      "variety": "청양",
+      "standard": "7.000kg상자",
+      "kg_per_package": 7.0,
+      "price_kg": 4614,
+      "trade_count": 2,
+      "quantity_kg": 14.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "청양고추",
+      "variety": "청양",
+      "standard": "8.000kg상자",
+      "kg_per_package": 8.0,
+      "price_kg": 4350,
+      "trade_count": 2,
+      "quantity_kg": 16.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "청양고추",
+      "variety": "청양",
+      "standard": "9.000kg상자",
+      "kg_per_package": 9.0,
+      "price_kg": 4611,
+      "trade_count": 2,
+      "quantity_kg": 18.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "청양고추",
+      "variety": "홍청양",
+      "standard": "11.200kg상자",
+      "kg_per_package": 11.2,
+      "price_kg": 8214,
+      "trade_count": 2,
+      "quantity_kg": 22.4
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210001",
+      "market_name": "부산엄궁",
+      "product": "홍고추",
+      "variety": "홍고추(일반)",
+      "standard": "11.200kg상자",
+      "kg_per_package": 11.2,
+      "price_kg": 3482,
+      "trade_count": 19,
+      "quantity_kg": 1041.6
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "깻잎",
+      "variety": "깻잎(일반)",
+      "standard": "1.000kg상자",
+      "kg_per_package": 1.0,
+      "price_kg": 6800,
+      "trade_count": 3,
+      "quantity_kg": 65.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "깻잎",
+      "variety": "깻잎(일반)",
+      "standard": "1.300kg상자",
+      "kg_per_package": 1.3,
+      "price_kg": 3538,
+      "trade_count": 1,
+      "quantity_kg": 19.5
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "깻잎",
+      "variety": "깻잎(일반)",
+      "standard": "1.400kg상자",
+      "kg_per_package": 1.4,
+      "price_kg": 6250,
+      "trade_count": 2,
+      "quantity_kg": 67.2
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "깻잎",
+      "variety": "깻잎(일반)",
+      "standard": "1.600kg상자",
+      "kg_per_package": 1.6,
+      "price_kg": 7219,
+      "trade_count": 4,
+      "quantity_kg": 72.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "깻잎",
+      "variety": "깻잎(일반)",
+      "standard": "1.700kg상자",
+      "kg_per_package": 1.7,
+      "price_kg": 6441,
+      "trade_count": 4,
+      "quantity_kg": 83.3
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "깻잎",
+      "variety": "깻잎(일반)",
+      "standard": "1.800kg상자",
+      "kg_per_package": 1.8,
+      "price_kg": 6083,
+      "trade_count": 4,
+      "quantity_kg": 88.2
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "깻잎",
+      "variety": "깻잎(일반)",
+      "standard": "1.900kg상자",
+      "kg_per_package": 1.9,
+      "price_kg": 6316,
+      "trade_count": 7,
+      "quantity_kg": 218.5
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "깻잎",
+      "variety": "깻잎(일반)",
+      "standard": "2.000kg상자",
+      "kg_per_package": 2.0,
+      "price_kg": 5850,
+      "trade_count": 5,
+      "quantity_kg": 136.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "깻잎",
+      "variety": "깻잎(일반)",
+      "standard": "2.100kg상자",
+      "kg_per_package": 2.1,
+      "price_kg": 3762,
+      "trade_count": 7,
+      "quantity_kg": 231.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "깻잎",
+      "variety": "깻잎(일반)",
+      "standard": "2.200kg상자",
+      "kg_per_package": 2.2,
+      "price_kg": 5045,
+      "trade_count": 6,
+      "quantity_kg": 169.4
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "깻잎",
+      "variety": "깻잎(일반)",
+      "standard": "2.300kg상자",
+      "kg_per_package": 2.3,
+      "price_kg": 5565,
+      "trade_count": 5,
+      "quantity_kg": 138.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "깻잎",
+      "variety": "깻잎(일반)",
+      "standard": "2.400kg상자",
+      "kg_per_package": 2.4,
+      "price_kg": 5917,
+      "trade_count": 1,
+      "quantity_kg": 24.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "깻잎",
+      "variety": "깻잎(일반)",
+      "standard": "2.500kg상자",
+      "kg_per_package": 2.5,
+      "price_kg": 4800,
+      "trade_count": 1,
+      "quantity_kg": 32.5
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "깻잎",
+      "variety": "깻잎(일반)",
+      "standard": "2.600kg상자",
+      "kg_per_package": 2.6,
+      "price_kg": 5577,
+      "trade_count": 2,
+      "quantity_kg": 189.8
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "깻잎",
+      "variety": "깻잎(일반)",
+      "standard": "2.800kg상자",
+      "kg_per_package": 2.8,
+      "price_kg": 3946,
+      "trade_count": 4,
+      "quantity_kg": 131.6
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "깻잎",
+      "variety": "깻잎(일반)",
+      "standard": "2.900kg상자",
+      "kg_per_package": 2.9,
+      "price_kg": 3776,
+      "trade_count": 8,
+      "quantity_kg": 336.4
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "깻잎",
+      "variety": "깻잎(일반)",
+      "standard": "3.000kg상자",
+      "kg_per_package": 3.0,
+      "price_kg": 3733,
+      "trade_count": 24,
+      "quantity_kg": 1083.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "깻잎",
+      "variety": "깻잎순",
+      "standard": "1.500kg상자",
+      "kg_per_package": 1.5,
+      "price_kg": 2667,
+      "trade_count": 1,
+      "quantity_kg": 1.5
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "깻잎",
+      "variety": "깻잎순",
+      "standard": "3.000kg봉지",
+      "kg_per_package": 3.0,
+      "price_kg": 3417,
+      "trade_count": 2,
+      "quantity_kg": 6.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "깻잎",
+      "variety": "깻잎순",
+      "standard": "3.800kg상자",
+      "kg_per_package": 3.8,
+      "price_kg": 4184,
+      "trade_count": 1,
+      "quantity_kg": 7.6
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "깻잎",
+      "variety": "깻잎순",
+      "standard": "3.900kg상자",
+      "kg_per_package": 3.9,
+      "price_kg": 4333,
+      "trade_count": 1,
+      "quantity_kg": 3.9
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "깻잎",
+      "variety": "깻잎순",
+      "standard": "4.000kg봉지",
+      "kg_per_package": 4.0,
+      "price_kg": 3750,
+      "trade_count": 50,
+      "quantity_kg": 640.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "깻잎",
+      "variety": "깻잎순",
+      "standard": "5.000kg봉지",
+      "kg_per_package": 5.0,
+      "price_kg": 4100,
+      "trade_count": 1,
+      "quantity_kg": 5.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "꽈리고추",
+      "variety": "꽈리고추(일반)",
+      "standard": "4.400kg상자",
+      "kg_per_package": 4.4,
+      "price_kg": 4477,
+      "trade_count": 4,
+      "quantity_kg": 180.4
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "꽈리고추",
+      "variety": "꽈리고추(일반)",
+      "standard": "4.500kg상자",
+      "kg_per_package": 4.5,
+      "price_kg": 3778,
+      "trade_count": 9,
+      "quantity_kg": 648.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "꽈리고추",
+      "variety": "꽈리고추(일반)",
+      "standard": "4.600kg상자",
+      "kg_per_package": 4.6,
+      "price_kg": 3891,
+      "trade_count": 9,
+      "quantity_kg": 257.6
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "꽈리고추",
+      "variety": "꽈리고추(일반)",
+      "standard": "4.700kg상자",
+      "kg_per_package": 4.7,
+      "price_kg": 3734,
+      "trade_count": 6,
+      "quantity_kg": 211.5
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "당근",
+      "variety": "당근(수입)",
+      "standard": "10.000kg상자",
+      "kg_per_package": 10.0,
+      "price_kg": 700,
+      "trade_count": 2,
+      "quantity_kg": 250.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "당근",
+      "variety": "당근(일반)",
+      "standard": "20.000kg상자",
+      "kg_per_package": 20.0,
+      "price_kg": 750,
+      "trade_count": 5,
+      "quantity_kg": 360.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "당근",
+      "variety": "흙당근",
+      "standard": "20.000kg상자",
+      "kg_per_package": 20.0,
+      "price_kg": 1500,
+      "trade_count": 11,
+      "quantity_kg": 4760.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "대파",
+      "variety": "대파(일반)",
+      "standard": "0.750kg단",
+      "kg_per_package": 0.75,
+      "price_kg": 2080,
+      "trade_count": 5,
+      "quantity_kg": 1141.5
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "대파",
+      "variety": "대파(일반)",
+      "standard": "0.800kg단",
+      "kg_per_package": 0.8,
+      "price_kg": 1506,
+      "trade_count": 30,
+      "quantity_kg": 3828.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "대파",
+      "variety": "대파(일반)",
+      "standard": "0.850kg단",
+      "kg_per_package": 0.85,
+      "price_kg": 2082,
+      "trade_count": 24,
+      "quantity_kg": 6171.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "대파",
+      "variety": "대파(일반)",
+      "standard": "0.900kg단",
+      "kg_per_package": 0.9,
+      "price_kg": 1722,
+      "trade_count": 11,
+      "quantity_kg": 2799.9
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "대파",
+      "variety": "대파(일반)",
+      "standard": "0.950kg단",
+      "kg_per_package": 0.95,
+      "price_kg": 895,
+      "trade_count": 2,
+      "quantity_kg": 665.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "대파",
+      "variety": "대파(일반)",
+      "standard": "1.000kg단",
+      "kg_per_package": 1.0,
+      "price_kg": 1100,
+      "trade_count": 2,
+      "quantity_kg": 600.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "대파",
+      "variety": "대파(일반)",
+      "standard": "10.000kg상자",
+      "kg_per_package": 10.0,
+      "price_kg": 600,
+      "trade_count": 3,
+      "quantity_kg": 490.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "대파",
+      "variety": "대파(일반)",
+      "standard": "5.000kg그물망",
+      "kg_per_package": 5.0,
+      "price_kg": 1200,
+      "trade_count": 3,
+      "quantity_kg": 700.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "마늘",
+      "variety": "마늘쫑(수입)",
+      "standard": "10.000kg상자",
+      "kg_per_package": 10.0,
+      "price_kg": 2100,
+      "trade_count": 2,
+      "quantity_kg": 70.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "마늘",
+      "variety": "마늘쫑(수입)",
+      "standard": "8.000kg상자",
+      "kg_per_package": 8.0,
+      "price_kg": 2500,
+      "trade_count": 3,
+      "quantity_kg": 200.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "미나리",
+      "variety": "미나리(일반)",
+      "standard": "0.200kg.",
+      "kg_per_package": 0.2,
+      "price_kg": 10675,
+      "trade_count": 2,
+      "quantity_kg": 40.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "미나리",
+      "variety": "미나리(일반)",
+      "standard": "0.200kg봉지",
+      "kg_per_package": 0.2,
+      "price_kg": 10425,
+      "trade_count": 8,
+      "quantity_kg": 192.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "미나리",
+      "variety": "미나리(일반)",
+      "standard": "0.500kg단",
+      "kg_per_package": 0.5,
+      "price_kg": 3820,
+      "trade_count": 12,
+      "quantity_kg": 765.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "미나리",
+      "variety": "미나리(일반)",
+      "standard": "1.000kg단",
+      "kg_per_package": 1.0,
+      "price_kg": 3660,
+      "trade_count": 7,
+      "quantity_kg": 818.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "미나리",
+      "variety": "미나리(일반)",
+      "standard": "10.000kg상자",
+      "kg_per_package": 10.0,
+      "price_kg": 13850,
+      "trade_count": 5,
+      "quantity_kg": 130.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "미나리",
+      "variety": "미나리(일반)",
+      "standard": "4.000kg봉지",
+      "kg_per_package": 4.0,
+      "price_kg": 9500,
+      "trade_count": 1,
+      "quantity_kg": 16.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "미나리",
+      "variety": "미나리(일반)",
+      "standard": "4.000kg상자",
+      "kg_per_package": 4.0,
+      "price_kg": 9000,
+      "trade_count": 5,
+      "quantity_kg": 116.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "배",
+      "variety": "신고",
+      "standard": "15.000kg상자",
+      "kg_per_package": 15.0,
+      "price_kg": 1933,
+      "trade_count": 14,
+      "quantity_kg": 2865.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "배",
+      "variety": "신고",
+      "standard": "15.000kg파렛트",
+      "kg_per_package": 15.0,
+      "price_kg": 3467,
+      "trade_count": 1,
+      "quantity_kg": 540.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "부추",
+      "variety": "부추(일반)",
+      "standard": "0.500kg단",
+      "kg_per_package": 0.5,
+      "price_kg": 6800,
+      "trade_count": 66,
+      "quantity_kg": 4510.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "양배추",
+      "variety": "브로코리(수입)",
+      "standard": "8.000kg상자",
+      "kg_per_package": 8.0,
+      "price_kg": 2875,
+      "trade_count": 7,
+      "quantity_kg": 344.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "양배추",
+      "variety": "브로콜리(일반)",
+      "standard": "8.000kg상자",
+      "kg_per_package": 8.0,
+      "price_kg": 1912,
+      "trade_count": 88,
+      "quantity_kg": 4584.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "양배추",
+      "variety": "양배추(수입)",
+      "standard": "15.000kg상자",
+      "kg_per_package": 15.0,
+      "price_kg": 270,
+      "trade_count": 2,
+      "quantity_kg": 750.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "양배추",
+      "variety": "양배추(일반)",
+      "standard": "10.000kg그물망",
+      "kg_per_package": 10.0,
+      "price_kg": 420,
+      "trade_count": 4,
+      "quantity_kg": 2440.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "양배추",
+      "variety": "양배추(일반)",
+      "standard": "12.000kg그물망",
+      "kg_per_package": 12.0,
+      "price_kg": 367,
+      "trade_count": 1,
+      "quantity_kg": 768.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "양배추",
+      "variety": "양배추(일반)",
+      "standard": "6.000kg그물망",
+      "kg_per_package": 6.0,
+      "price_kg": 367,
+      "trade_count": 1,
+      "quantity_kg": 600.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "양배추",
+      "variety": "양배추(일반)",
+      "standard": "7.000kg그물망",
+      "kg_per_package": 7.0,
+      "price_kg": 400,
+      "trade_count": 1,
+      "quantity_kg": 700.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "양배추",
+      "variety": "양배추(일반)",
+      "standard": "8.000kg그물망",
+      "kg_per_package": 8.0,
+      "price_kg": 425,
+      "trade_count": 2,
+      "quantity_kg": 904.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "양배추",
+      "variety": "양배추(일반)",
+      "standard": "9.000kg그물망",
+      "kg_per_package": 9.0,
+      "price_kg": 367,
+      "trade_count": 2,
+      "quantity_kg": 738.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "양배추",
+      "variety": "콜라비(일반)",
+      "standard": "15.000kg상자",
+      "kg_per_package": 15.0,
+      "price_kg": 487,
+      "trade_count": 5,
+      "quantity_kg": 435.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "양파",
+      "variety": "양파(일반)",
+      "standard": "20.000kg그물망",
+      "kg_per_package": 20.0,
+      "price_kg": 1315,
+      "trade_count": 22,
+      "quantity_kg": 22000.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "오이",
+      "variety": "가시오이",
+      "standard": "10.000kg상자",
+      "kg_per_package": 10.0,
+      "price_kg": 3300,
+      "trade_count": 111,
+      "quantity_kg": 11290.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "오이",
+      "variety": "백다다기",
+      "standard": "10.000kg상자",
+      "kg_per_package": 10.0,
+      "price_kg": 3590,
+      "trade_count": 17,
+      "quantity_kg": 2290.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "오이고추",
+      "variety": "오이고추",
+      "standard": "10.500kg상자",
+      "kg_per_package": 10.5,
+      "price_kg": 886,
+      "trade_count": 1,
+      "quantity_kg": 10.5
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "오이고추",
+      "variety": "오이고추",
+      "standard": "10.700kg상자",
+      "kg_per_package": 10.7,
+      "price_kg": 1402,
+      "trade_count": 1,
+      "quantity_kg": 21.4
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "오이고추",
+      "variety": "오이고추",
+      "standard": "11.000kg상자",
+      "kg_per_package": 11.0,
+      "price_kg": 1705,
+      "trade_count": 6,
+      "quantity_kg": 715.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "오이고추",
+      "variety": "오이고추",
+      "standard": "11.200kg상자",
+      "kg_per_package": 11.2,
+      "price_kg": 1384,
+      "trade_count": 5,
+      "quantity_kg": 649.6
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "오이고추",
+      "variety": "오이고추",
+      "standard": "11.300kg상자",
+      "kg_per_package": 11.3,
+      "price_kg": 1372,
+      "trade_count": 7,
+      "quantity_kg": 576.3
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "오이고추",
+      "variety": "오이고추",
+      "standard": "11.400kg상자",
+      "kg_per_package": 11.4,
+      "price_kg": 1250,
+      "trade_count": 4,
+      "quantity_kg": 216.6
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "오이고추",
+      "variety": "오이고추",
+      "standard": "12.000kg상자",
+      "kg_per_package": 12.0,
+      "price_kg": 1708,
+      "trade_count": 1,
+      "quantity_kg": 12.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "오이고추",
+      "variety": "오이고추",
+      "standard": "14.400kg상자",
+      "kg_per_package": 14.4,
+      "price_kg": 917,
+      "trade_count": 1,
+      "quantity_kg": 14.4
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "오이고추",
+      "variety": "오이고추",
+      "standard": "15.200kg상자",
+      "kg_per_package": 15.2,
+      "price_kg": 1938,
+      "trade_count": 2,
+      "quantity_kg": 30.4
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "오이고추",
+      "variety": "오이고추",
+      "standard": "5.000kg상자",
+      "kg_per_package": 5.0,
+      "price_kg": 2880,
+      "trade_count": 1,
+      "quantity_kg": 5.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "오이고추",
+      "variety": "오이고추",
+      "standard": "5.600kg상자",
+      "kg_per_package": 5.6,
+      "price_kg": 1107,
+      "trade_count": 1,
+      "quantity_kg": 5.6
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "적양배추",
+      "variety": "적채(일반)",
+      "standard": "10.000kg상자",
+      "kg_per_package": 10.0,
+      "price_kg": 700,
+      "trade_count": 1,
+      "quantity_kg": 100.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "적양배추",
+      "variety": "적채(일반)",
+      "standard": "8.900kg상자",
+      "kg_per_package": 8.9,
+      "price_kg": 652,
+      "trade_count": 1,
+      "quantity_kg": 89.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "쪽파",
+      "variety": "깐쪽파",
+      "standard": "1.000kg단",
+      "kg_per_package": 1.0,
+      "price_kg": 3600,
+      "trade_count": 57,
+      "quantity_kg": 1010.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "쪽파",
+      "variety": "깐쪽파",
+      "standard": "1.200kg단",
+      "kg_per_package": 1.2,
+      "price_kg": 3633,
+      "trade_count": 1,
+      "quantity_kg": 15.6
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "쪽파",
+      "variety": "깐쪽파",
+      "standard": "10.000kg상자",
+      "kg_per_package": 10.0,
+      "price_kg": 4000,
+      "trade_count": 13,
+      "quantity_kg": 300.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "쪽파",
+      "variety": "깐쪽파",
+      "standard": "5.000kg상자",
+      "kg_per_package": 5.0,
+      "price_kg": 4880,
+      "trade_count": 1,
+      "quantity_kg": 25.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "쪽파",
+      "variety": "쪽파(일반)",
+      "standard": "1.000kg단",
+      "kg_per_package": 1.0,
+      "price_kg": 2200,
+      "trade_count": 3,
+      "quantity_kg": 105.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "쪽파",
+      "variety": "쪽파(일반)",
+      "standard": "1.100kg단",
+      "kg_per_package": 1.1,
+      "price_kg": 2455,
+      "trade_count": 7,
+      "quantity_kg": 683.1
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "쪽파",
+      "variety": "쪽파(일반)",
+      "standard": "1.200kg단",
+      "kg_per_package": 1.2,
+      "price_kg": 1433,
+      "trade_count": 61,
+      "quantity_kg": 5961.6
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "쪽파",
+      "variety": "쪽파(일반)",
+      "standard": "1.300kg단",
+      "kg_per_package": 1.3,
+      "price_kg": 2404,
+      "trade_count": 26,
+      "quantity_kg": 2425.8
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "쪽파",
+      "variety": "쪽파(일반)",
+      "standard": "1.400kg단",
+      "kg_per_package": 1.4,
+      "price_kg": 3000,
+      "trade_count": 1,
+      "quantity_kg": 116.2
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "쪽파",
+      "variety": "쪽파(일반)",
+      "standard": "1.500kg단",
+      "kg_per_package": 1.5,
+      "price_kg": 1213,
+      "trade_count": 17,
+      "quantity_kg": 2556.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "쪽파",
+      "variety": "쪽파(일반)",
+      "standard": "1.600kg단",
+      "kg_per_package": 1.6,
+      "price_kg": 1250,
+      "trade_count": 3,
+      "quantity_kg": 320.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "쪽파",
+      "variety": "쪽파(일반)",
+      "standard": "1.700kg단",
+      "kg_per_package": 1.7,
+      "price_kg": 235,
+      "trade_count": 6,
+      "quantity_kg": 1079.5
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "쪽파",
+      "variety": "쪽파(일반)",
+      "standard": "2.000kg단",
+      "kg_per_package": 2.0,
+      "price_kg": 160,
+      "trade_count": 6,
+      "quantity_kg": 1200.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "청경채",
+      "variety": "청경채(일반)",
+      "standard": "4.000kg상자",
+      "kg_per_package": 4.0,
+      "price_kg": 4000,
+      "trade_count": 2,
+      "quantity_kg": 104.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "청양고추",
+      "variety": "청양",
+      "standard": "10.000kg상자",
+      "kg_per_package": 10.0,
+      "price_kg": 4330,
+      "trade_count": 1,
+      "quantity_kg": 60.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "청양고추",
+      "variety": "청양",
+      "standard": "10.900kg상자",
+      "kg_per_package": 10.9,
+      "price_kg": 3028,
+      "trade_count": 1,
+      "quantity_kg": 65.4
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "청양고추",
+      "variety": "청양",
+      "standard": "11.000kg상자",
+      "kg_per_package": 11.0,
+      "price_kg": 4605,
+      "trade_count": 14,
+      "quantity_kg": 1331.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "청양고추",
+      "variety": "청양",
+      "standard": "11.100kg상자",
+      "kg_per_package": 11.1,
+      "price_kg": 3928,
+      "trade_count": 3,
+      "quantity_kg": 188.7
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "청양고추",
+      "variety": "청양",
+      "standard": "11.300kg상자",
+      "kg_per_package": 11.3,
+      "price_kg": 4509,
+      "trade_count": 10,
+      "quantity_kg": 1412.5
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "청양고추",
+      "variety": "청양",
+      "standard": "11.400kg상자",
+      "kg_per_package": 11.4,
+      "price_kg": 5044,
+      "trade_count": 8,
+      "quantity_kg": 1197.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "청양고추",
+      "variety": "청양",
+      "standard": "11.500kg상자",
+      "kg_per_package": 11.5,
+      "price_kg": 4070,
+      "trade_count": 9,
+      "quantity_kg": 747.5
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "청양고추",
+      "variety": "청양",
+      "standard": "11.600kg상자",
+      "kg_per_package": 11.6,
+      "price_kg": 1293,
+      "trade_count": 1,
+      "quantity_kg": 92.8
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "청양고추",
+      "variety": "청양",
+      "standard": "13.300kg상자",
+      "kg_per_package": 13.3,
+      "price_kg": 4135,
+      "trade_count": 3,
+      "quantity_kg": 53.2
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "청양고추",
+      "variety": "청양",
+      "standard": "6.700kg상자",
+      "kg_per_package": 6.7,
+      "price_kg": 3433,
+      "trade_count": 1,
+      "quantity_kg": 6.7
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "청양고추",
+      "variety": "청양",
+      "standard": "7.500kg상자",
+      "kg_per_package": 7.5,
+      "price_kg": 3300,
+      "trade_count": 1,
+      "quantity_kg": 7.5
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "청양고추",
+      "variety": "청양",
+      "standard": "8.800kg상자",
+      "kg_per_package": 8.8,
+      "price_kg": 4659,
+      "trade_count": 1,
+      "quantity_kg": 8.8
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "청양고추",
+      "variety": "홍청양",
+      "standard": "11.500kg상자",
+      "kg_per_package": 11.5,
+      "price_kg": 6361,
+      "trade_count": 2,
+      "quantity_kg": 23.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "홍고추",
+      "variety": "홍고추(일반)",
+      "standard": "10.700kg상자",
+      "kg_per_package": 10.7,
+      "price_kg": 2804,
+      "trade_count": 1,
+      "quantity_kg": 10.7
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "홍고추",
+      "variety": "홍고추(일반)",
+      "standard": "11.200kg상자",
+      "kg_per_package": 11.2,
+      "price_kg": 3250,
+      "trade_count": 2,
+      "quantity_kg": 112.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "홍고추",
+      "variety": "홍고추(일반)",
+      "standard": "11.300kg상자",
+      "kg_per_package": 11.3,
+      "price_kg": 3867,
+      "trade_count": 2,
+      "quantity_kg": 158.2
+    },
+    {
+      "date": "2026-12-05",
+      "market": "210009",
+      "market_name": "부산반여",
+      "product": "홍고추",
+      "variety": "홍고추(일반)",
+      "standard": "11.700kg상자",
+      "kg_per_package": 11.7,
+      "price_kg": 2692,
+      "trade_count": 1,
+      "quantity_kg": 35.1
+    },
+    {
+      "date": "2026-12-05",
+      "market": "220001",
+      "market_name": "대구북부",
+      "product": "당근",
+      "variety": "당근(일반)",
+      "standard": "20.000kg상자",
+      "kg_per_package": 20.0,
+      "price_kg": 1350,
+      "trade_count": 18,
+      "quantity_kg": 12840.0
+    },
+    {
+      "date": "2026-12-05",
+      "market": "220001",
+      "market_name": "대구북부",
+      "product": "배",
+      "variety": "신고",
+      "standard": "15.000kg상자",
+      "kg_per_package": 15.0,
+      "price_kg": 2233,
+      "trade_count": 75,
+      "quantity_kg": 6255.0
     },
     {
       "date": "2026-12-05",
